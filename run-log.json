@@ -1,5 +1,42 @@
 [
   {
+    "timestamp": "2026-11-29T23:20:13.514Z",
+    "hub": "Stirling",
+    "venues": [
+      {
+        "venue": "The Albert Halls",
+        "url": "https://stirlingevents.org/whats-on/venue/albert-halls/",
+        "filename": "stirling-the-albert-halls.json",
+        "events": 33,
+        "status": "healthy"
+      },
+      {
+        "venue": "Tolbooth",
+        "url": "https://stirlingevents.org/whats-on/venue/tolbooth/",
+        "filename": "stirling-tolbooth.json",
+        "events": 41,
+        "status": "healthy"
+      },
+      {
+        "venue": "Macrobert Arts Centre",
+        "url": "https://www.macrobertartscentre.org/whats-on/",
+        "filename": "stirling-macrobert-arts-centre.json",
+        "events": 56,
+        "status": "healthy"
+      },
+      {
+        "venue": "Fubar",
+        "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/",
+        "filename": "stirling-fubar.json",
+        "events": 15,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 145,
+    "errors": [],
+    "duration_seconds": 1211
+  },
+  {
     "timestamp": "2026-11-29T23:16:42.342Z",
     "hub": "Colmore",
     "venues": [
@@ -1656,21 +1693,5 @@
       }
     ],
     "duration_seconds": 0
-  },
-  {
-    "timestamp": "2026-10-23T13:34:01.187Z",
-    "hub": "Colmore",
-    "venues": [
-      {
-        "venue": "Hotel du Vin Birmingham",
-        "url": "https://fp.sevenrooms.com/events/birminghamhotelduvinbistro",
-        "filename": "colmore-hotel-du-vin-birmingham.json",
-        "events": 10,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 10,
-    "errors": [],
-    "duration_seconds": 16
   }
 ]
