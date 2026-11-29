@@ -1,5 +1,54 @@
 [
   {
+    "timestamp": "2026-11-29T23:01:19.229Z",
+    "hub": "Harborne",
+    "venues": [
+      {
+        "venue": "St John's Church Harborne",
+        "url": "https://stjohns.churchsuite.com/embed/calendar/json",
+        "filename": "harborne-stjohns-churchsuite-com.json",
+        "events": 181,
+        "status": "healthy"
+      },
+      {
+        "venue": "White Horse Harborne",
+        "url": "http://www.whitehorseharborne.com/Live-Music.html",
+        "filename": "harborne-whitehorseharborne-com.json",
+        "events": 2,
+        "status": "low"
+      },
+      {
+        "venue": "Harborne Pool & Fitness Centre",
+        "url": "https://www.placesleisure.org/centres/harborne-pool-and-fitness-centre/",
+        "filename": "harborne-placesleisure-org.json",
+        "events": 38,
+        "status": "healthy"
+      },
+      {
+        "venue": "Harborne Golf Club",
+        "url": "https://www.harbornegolfclub.org.uk/opens",
+        "filename": "harborne-harbornegolfclub-org-uk.json",
+        "events": 11,
+        "status": "healthy"
+      },
+      {
+        "venue": "Barefoot Yoga Harborne",
+        "url": "https://momence.com/u/barefoot-birmingham-LwZpQe",
+        "filename": "harborne-momence-com.json",
+        "events": 144,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 376,
+    "errors": [
+      {
+        "url": "https://www.craftunionpubs.com/harborne-stores-birmingham/sport",
+        "error": "JSON parse failed: Unexpected token 'R', \"Redirecting...\n\" is not valid JSON"
+      }
+    ],
+    "duration_seconds": 76
+  },
+  {
     "timestamp": "2026-11-29T23:00:34.880Z",
     "hub": "Inverness",
     "venues": [
@@ -1546,21 +1595,5 @@
     "total_events": 10,
     "errors": [],
     "duration_seconds": 15
-  },
-  {
-    "timestamp": "2026-10-23T12:57:18.702Z",
-    "hub": "Inverness",
-    "venues": [
-      {
-        "venue": "Inverness Castle",
-        "url": "https://invernesscastle.scot/whats-on",
-        "filename": "inverness-invernesscastle-scot.json",
-        "events": 44,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 44,
-    "errors": [],
-    "duration_seconds": 7
   }
 ]
