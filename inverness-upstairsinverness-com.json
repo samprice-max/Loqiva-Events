@@ -1,48 +1,18 @@
 [
   {
-    "id": 1080171482,
-    "title": "Haiver at Upstairs Inverness",
-    "description": "<p>Glasgow indie band Haiver bring their debut album The Ghost Dance north for a night at Upstairs.</p>",
+    "id": 579087775,
+    "title": "Ravemore Event of Year Party",
+    "description": "<p>Ravemore Event of Year Party at Upstairs.</p>",
     "address": "Upstairs, 14 Bridge St, Inverness, IV1 1HD",
     "longitude": -4.225830765816532,
     "latitude": 57.47744216502537,
     "venue_name": "Upstairs",
-    "image_url": "https://static.wixstatic.com/media/9c3627_390a3807e25d4729bc567eade75c45ba~mv2.png",
-    "tickets_url": "https://www.skiddle.com/whats-on/Inverness/Upstairs-Inverness/Haiver/42829148/",
-    "url": "https://www.skiddle.com/whats-on/Inverness/Upstairs-Inverness/Haiver/42829148/",
-    "start_date": "2026-11-24 19:00:00",
-    "end_date": "2026-11-24 22:00:00",
-    "category": 12
-  },
-  {
-    "id": 1384819998,
-    "title": "Partybox Presents: Afrobeats",
-    "description": "<p>Partybox Presents: Afrobeats at Upstairs.</p>",
-    "address": "Upstairs, 14 Bridge St, Inverness, IV1 1HD",
-    "longitude": -4.225830765816532,
-    "latitude": 57.47744216502537,
-    "venue_name": "Upstairs",
-    "image_url": "https://static.wixstatic.com/media/9c3627_5e74f4507c6e4ca89b65546fc2c2686f~mv2.webp",
-    "tickets_url": "https://www.instagram.com/p/DfsE3wZRFdE/",
-    "url": "https://www.instagram.com/p/DfsE3wZRFdE/",
-    "start_date": "2026-11-27 23:00:00",
-    "end_date": "2026-11-28 03:00:00",
-    "category": 12
-  },
-  {
-    "id": 3069703095,
-    "title": "Thousand Mile Stare + With In Control",
-    "description": "<p>Thousand Mile Stare + With In Control at Upstairs.</p>",
-    "address": "Upstairs, 14 Bridge St, Inverness, IV1 1HD",
-    "longitude": -4.225830765816532,
-    "latitude": 57.47744216502537,
-    "venue_name": "Upstairs",
-    "image_url": "https://static.wixstatic.com/media/9c3627_6b4e1984c939499bb7790200fd554e49~mv2.jpeg",
-    "tickets_url": "https://www.upstairsinverness.com/event-details-registration/thousand-mile-stare-with-in-control",
-    "url": "https://www.upstairsinverness.com/event-details-registration/thousand-mile-stare-with-in-control",
-    "start_date": "2026-11-28 19:00:00",
-    "end_date": "2026-11-28 22:00:00",
-    "category": 12
+    "image_url": "https://static.wixstatic.com/media/9c3627_50220680624f44b49bb7bf3fff98eb4b~mv2.jpg",
+    "tickets_url": "https://www.instagram.com/ravemoree/",
+    "url": "https://www.instagram.com/ravemoree/",
+    "start_date": "2026-12-04 23:00:00",
+    "end_date": "2026-12-05 03:00:00",
+    "category": 16
   },
   {
     "id": 1895989212,
@@ -58,6 +28,21 @@
     "start_date": "2026-12-05 19:00:00",
     "end_date": "2026-12-05 22:00:00",
     "category": 11
+  },
+  {
+    "id": 1237450750,
+    "title": "Miss Diagnosed | Drag Show",
+    "description": "<p>Miss Diagnosed | Drag Show at Upstairs.</p>",
+    "address": "Upstairs, 14 Bridge St, Inverness, IV1 1HD",
+    "longitude": -4.225830765816532,
+    "latitude": 57.47744216502537,
+    "venue_name": "Upstairs",
+    "image_url": "https://static.wixstatic.com/media/9c3627_a1402a8d80594b149f80cf71ff4fb593~mv2.png",
+    "tickets_url": "https://www.instagram.com/miss.diagnosed.drag/",
+    "url": "https://www.instagram.com/miss.diagnosed.drag/",
+    "start_date": "2026-12-11 19:00:00",
+    "end_date": "2026-12-11 23:00:00",
+    "category": 16
   },
   {
     "id": 2124734287,
@@ -105,6 +90,21 @@
     "category": 12
   },
   {
+    "id": 2427649856,
+    "title": "Louden",
+    "description": "<p>Louden at Upstairs.</p>",
+    "address": "Upstairs, 14 Bridge St, Inverness, IV1 1HD",
+    "longitude": -4.225830765816532,
+    "latitude": 57.47744216502537,
+    "venue_name": "Upstairs",
+    "image_url": "https://static.wixstatic.com/media/29ec5f_f26e76f6e12d43ddae02a5324afeb0d1~mv2.jpg",
+    "tickets_url": "https://www.skiddle.com/whats-on/Inverness/Upstairs-Inverness/Louden/42622132/?sktag=15762",
+    "url": "https://www.skiddle.com/whats-on/Inverness/Upstairs-Inverness/Louden/42622132/?sktag=15762",
+    "start_date": "2026-12-20 19:00:00",
+    "end_date": "2026-12-20 22:00:00",
+    "category": 12
+  },
+  {
     "id": 3997746396,
     "title": "Scott Fraser - Comedy Show",
     "description": "<p>We are back on Sunday the 27th of December with our comedy night at Upstairs Inverness, with headliner Scott Fraser!<br>Scott Fraser has developed an incredible comedy set, which is versatile and dripping with cleverness. He has a truly unique way of building context and subverting expectations. A ter</p>",
@@ -147,6 +147,21 @@
     "url": "https://www.upstairsinverness.com/event-details-registration/colin-graham",
     "start_date": "2027-02-26 19:00:00",
     "end_date": "2027-02-26 22:00:00",
+    "category": 12
+  },
+  {
+    "id": 2536410820,
+    "title": "Gasgiant & The Little Mill of Happiness",
+    "description": "<p>Gasgiant &amp; The Little Mill of Happiness team up for a huge double bill at Upstairs Inverness on Saturday, March 6th 2027.</p>",
+    "address": "Upstairs, 14 Bridge St, Inverness, IV1 1HD",
+    "longitude": -4.225830765816532,
+    "latitude": 57.47744216502537,
+    "venue_name": "Upstairs",
+    "image_url": "https://static.wixstatic.com/media/9c3627_9719db88ed964fab9ab0e46ab8e72fee~mv2.jpeg",
+    "tickets_url": "https://www.skiddle.com/whats-on/Inverness/Upstairs-Inverness/Gasgiant--The-Little-Mill-of-Happiness/43226643/",
+    "url": "https://www.skiddle.com/whats-on/Inverness/Upstairs-Inverness/Gasgiant--The-Little-Mill-of-Happiness/43226643/",
+    "start_date": "2027-03-06 19:00:00",
+    "end_date": "2027-03-06 22:00:00",
     "category": 12
   },
   {
