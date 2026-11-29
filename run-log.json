@@ -1,5 +1,77 @@
 [
   {
+    "timestamp": "2026-11-29T23:02:08.309Z",
+    "hub": "Royal Tunbridge Wells",
+    "venues": [
+      {
+        "venue": "Aura Night Club",
+        "url": "https://www.skiddle.com/whats-on/Tunbridge-Wells/",
+        "filename": "royal-tunbridge-wells-skiddle-com.json",
+        "events": 35,
+        "status": "healthy"
+      },
+      {
+        "venue": "Spa Valley Railway",
+        "url": "https://spavalleyrailway.co.uk/wp-json/spavalley-api/v1/events",
+        "filename": "royal-tunbridge-wells-spavalleyrailway-co-uk.json",
+        "events": 319,
+        "status": "healthy"
+      },
+      {
+        "venue": "The Forum",
+        "url": "https://www.twforum.co.uk/listings",
+        "filename": "royal-tunbridge-wells-twforum-co-uk.json",
+        "events": 94,
+        "status": "healthy"
+      },
+      {
+        "venue": "King Charles the Martyr",
+        "url": "https://www.kcmtw.org/events-calander/",
+        "filename": "royal-tunbridge-wells-kcmtw-org.json",
+        "events": 3,
+        "status": "healthy"
+      },
+      {
+        "venue": "https://www.70-72thepantiles.co.uk/upcoming-events/",
+        "url": "https://www.70-72thepantiles.co.uk/upcoming-events/",
+        "filename": "royal-tunbridge-wells-70-72thepantiles-co-uk.json",
+        "events": 32,
+        "status": "healthy"
+      },
+      {
+        "venue": "The Pantiles",
+        "url": "https://thepantiles.com/events/",
+        "filename": "royal-tunbridge-wells-thepantiles-com.json",
+        "events": 20,
+        "status": "healthy"
+      },
+      {
+        "venue": "The Royal Wells Hotel",
+        "url": "https://royalwells.co.uk/upcoming-events/",
+        "filename": "royal-tunbridge-wells-royalwells-co-uk.json",
+        "events": 3,
+        "status": "healthy"
+      },
+      {
+        "venue": "Hotel du Vin Tunbridge Wells",
+        "url": "https://fp.sevenrooms.com/events/tunbridgewellshotelduvinbistro",
+        "filename": "royal-tunbridge-wells-hotel-du-vin-tunbridge-wells.json",
+        "events": 1,
+        "status": "low"
+      },
+      {
+        "venue": "The Amelia Scott",
+        "url": "https://theamelia.co.uk/events/",
+        "filename": "royal-tunbridge-wells-theamelia-co-uk.json",
+        "events": 222,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 729,
+    "errors": [],
+    "duration_seconds": 125
+  },
+  {
     "timestamp": "2026-11-29T23:01:19.229Z",
     "hub": "Harborne",
     "venues": [
@@ -1566,22 +1638,6 @@
   },
   {
     "timestamp": "2026-10-23T13:24:49.838Z",
-    "hub": "Colmore",
-    "venues": [
-      {
-        "venue": "Hotel du Vin Birmingham",
-        "url": "https://fp.sevenrooms.com/events/birminghamhotelduvinbistro",
-        "filename": "colmore-hotel-du-vin-birmingham.json",
-        "events": 10,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 10,
-    "errors": [],
-    "duration_seconds": 15
-  },
-  {
-    "timestamp": "2026-10-23T13:19:07.369Z",
     "hub": "Colmore",
     "venues": [
       {
