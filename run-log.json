@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-03T15:08:51.347Z",
+    "hub": "Bankside",
+    "venues": [
+      {
+        "venue": "Menier Chocolate Factory",
+        "url": "https://www.menierchocolatefactory.com/whats-on/",
+        "filename": "bankside-menier-chocolate-factory.json",
+        "events": 90,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 90,
+    "errors": [],
+    "duration_seconds": 6
+  },
+  {
     "timestamp": "2026-11-29T23:20:13.514Z",
     "hub": "Stirling",
     "venues": [
@@ -1670,19 +1686,6 @@
   },
   {
     "timestamp": "2026-10-23T13:48:27.775Z",
-    "hub": "Colmore",
-    "venues": [],
-    "total_events": 0,
-    "errors": [
-      {
-        "url": "https://birminghamcathedral.com/whats-on/",
-        "error": "Events Calendar feed returned 520"
-      }
-    ],
-    "duration_seconds": 0
-  },
-  {
-    "timestamp": "2026-10-23T13:40:35.459Z",
     "hub": "Colmore",
     "venues": [],
     "total_events": 0,
