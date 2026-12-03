@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-03T16:43:37.026Z",
+    "hub": "Bankside",
+    "venues": [
+      {
+        "venue": "Shakespeare's Globe",
+        "url": "https://www.shakespearesglobe.com/whats-on/",
+        "filename": "bankside-shakespeare-s-globe.json",
+        "events": 255,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 255,
+    "errors": [],
+    "duration_seconds": 8
+  },
+  {
     "timestamp": "2026-12-03T16:39:59.888Z",
     "hub": "Bankside",
     "venues": [
@@ -1683,21 +1699,5 @@
     "total_events": 80,
     "errors": [],
     "duration_seconds": 3
-  },
-  {
-    "timestamp": "2026-10-23T13:51:05.535Z",
-    "hub": "Colmore",
-    "venues": [
-      {
-        "venue": "St Philip's Cathedral",
-        "url": "https://birminghamcathedral.com/whats-on/",
-        "filename": "colmore-st-philip-s-cathedral.json",
-        "events": 80,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 80,
-    "errors": [],
-    "duration_seconds": 5
   }
 ]
