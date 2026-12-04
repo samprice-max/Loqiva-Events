@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-04T15:42:24.963Z",
+    "hub": "Colchester",
+    "venues": [
+      {
+        "venue": "Charter Hall",
+        "url": "https://colchester-events.co.uk/whats-on/?venue_filter=Charter+Hall",
+        "filename": "colchester-charter-hall.json",
+        "events": 62,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 62,
+    "errors": [],
+    "duration_seconds": 49
+  },
+  {
     "timestamp": "2026-12-04T14:49:59.698Z",
     "hub": "Bankside",
     "venues": [
@@ -1707,21 +1723,5 @@
     "total_events": 114,
     "errors": [],
     "duration_seconds": 166
-  },
-  {
-    "timestamp": "2026-10-23T16:08:14.288Z",
-    "hub": "Colmore",
-    "venues": [
-      {
-        "venue": "Birmingham Town Hall",
-        "url": "https://bmusic.co.uk/whats-on",
-        "filename": "colmore-birmingham-town-hall.json",
-        "events": 114,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 114,
-    "errors": [],
-    "duration_seconds": 198
   }
 ]
