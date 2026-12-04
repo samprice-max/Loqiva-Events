@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-04T12:10:06.052Z",
+    "hub": "Bankside",
+    "venues": [
+      {
+        "venue": "Tate Modern",
+        "url": "https://www.tate.org.uk/whats-on?date_range=from_now&gallery_group=tate-modern",
+        "filename": "bankside-tate-modern.json",
+        "events": 65,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 65,
+    "errors": [],
+    "duration_seconds": 10
+  },
+  {
     "timestamp": "2026-12-04T12:09:03.685Z",
     "hub": "Bankside",
     "venues": [],
@@ -1662,22 +1678,6 @@
   },
   {
     "timestamp": "2026-10-23T14:46:12.715Z",
-    "hub": "Colmore",
-    "venues": [
-      {
-        "venue": "St Philip's Cathedral",
-        "url": "https://birminghamcathedral.com/whats-on/",
-        "filename": "colmore-st-philip-s-cathedral.json",
-        "events": 80,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 80,
-    "errors": [],
-    "duration_seconds": 3
-  },
-  {
-    "timestamp": "2026-10-23T13:59:10.507Z",
     "hub": "Colmore",
     "venues": [
       {
