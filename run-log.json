@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-04T12:44:47.776Z",
+    "hub": "Bankside",
+    "venues": [
+      {
+        "venue": "Borough Market",
+        "url": "https://boroughmarket.org.uk/events/",
+        "filename": "bankside-borough-market.json",
+        "events": 4,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 4,
+    "errors": [],
+    "duration_seconds": 4
+  },
+  {
     "timestamp": "2026-12-04T12:33:09.090Z",
     "hub": "Bankside",
     "venues": [
@@ -1683,13 +1699,5 @@
     "total_events": 0,
     "errors": [],
     "duration_seconds": 3
-  },
-  {
-    "timestamp": "2026-10-23T15:22:37.814Z",
-    "hub": "Colmore",
-    "venues": [],
-    "total_events": 0,
-    "errors": [],
-    "duration_seconds": 9
   }
 ]
