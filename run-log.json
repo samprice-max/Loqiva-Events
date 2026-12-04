@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-04T14:13:05.065Z",
+    "hub": "Bankside",
+    "venues": [
+      {
+        "venue": "Flat Iron Square",
+        "url": "https://flatironsquare.co.uk/whatson/",
+        "filename": "bankside-flat-iron-square.json",
+        "events": 19,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 19,
+    "errors": [],
+    "duration_seconds": 2
+  },
+  {
     "timestamp": "2026-12-04T14:10:48.462Z",
     "hub": "Bankside",
     "venues": [
@@ -1707,21 +1723,5 @@
     "total_events": 16,
     "errors": [],
     "duration_seconds": 6
-  },
-  {
-    "timestamp": "2026-10-23T15:41:57.470Z",
-    "hub": "Colmore",
-    "venues": [
-      {
-        "venue": "Loki Great Western Arcade",
-        "url": "https://www.lokiwine.co.uk/birmingham/",
-        "filename": "colmore-loki-great-western-arcade.json",
-        "events": 46,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 46,
-    "errors": [],
-    "duration_seconds": 285
   }
 ]
