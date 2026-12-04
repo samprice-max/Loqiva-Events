@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-04T13:53:04.922Z",
+    "hub": "Bankside",
+    "venues": [
+      {
+        "venue": "The Free Association",
+        "url": "https://www.thefreeassociation.co.uk/improv-comedy-shows/whats-on",
+        "filename": "bankside-the-free-association.json",
+        "events": 51,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 51,
+    "errors": [],
+    "duration_seconds": 26
+  },
+  {
     "timestamp": "2026-12-04T12:50:36.407Z",
     "hub": "Bankside",
     "venues": [
@@ -1699,13 +1715,5 @@
     "total_events": 0,
     "errors": [],
     "duration_seconds": 8
-  },
-  {
-    "timestamp": "2026-10-23T15:26:37.818Z",
-    "hub": "Colmore",
-    "venues": [],
-    "total_events": 0,
-    "errors": [],
-    "duration_seconds": 9
   }
 ]
