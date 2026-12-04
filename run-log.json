@@ -1,5 +1,13 @@
 [
   {
+    "timestamp": "2026-12-04T12:09:03.685Z",
+    "hub": "Bankside",
+    "venues": [],
+    "total_events": 0,
+    "errors": [],
+    "duration_seconds": 6
+  },
+  {
     "timestamp": "2026-12-03T16:43:37.026Z",
     "hub": "Bankside",
     "venues": [
@@ -1670,22 +1678,6 @@
   },
   {
     "timestamp": "2026-10-23T13:59:10.507Z",
-    "hub": "Colmore",
-    "venues": [
-      {
-        "venue": "St Philip's Cathedral",
-        "url": "https://birminghamcathedral.com/whats-on/",
-        "filename": "colmore-st-philip-s-cathedral.json",
-        "events": 80,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 80,
-    "errors": [],
-    "duration_seconds": 3
-  },
-  {
-    "timestamp": "2026-10-23T13:55:36.638Z",
     "hub": "Colmore",
     "venues": [
       {
