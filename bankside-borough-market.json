@@ -1,0 +1,62 @@
+[
+  {
+    "id": 346215414,
+    "title": "An Evening of Cheese",
+    "description": "<p>Get ready for a cheese-themed shopping extravaganza led by Borough Market’s community of cheesemongers.</p>",
+    "address": "Borough Market, London, SE1 9AH",
+    "longitude": -0.09047943961003727,
+    "latitude": 51.505592979667306,
+    "venue_name": "Borough Market",
+    "image_url": "https://boroughmarket.org.uk/wp-content/uploads/2024/10/Banner-2-scaled.jpg",
+    "tickets_url": "https://www.tickettailor.com/events/boroughmarket/2512952",
+    "url": "https://boroughmarket.org.uk/events/an-evening-of-cheese/",
+    "start_date": "2026-12-09 18:30:00",
+    "end_date": "2026-12-09 21:30:00",
+    "category": 8
+  },
+  {
+    "id": 570688516,
+    "title": "Market Explorers Garden – Spring half term",
+    "description": "<p>Free activities for young children during the spring half term week</p>",
+    "address": "Borough Market, London, SE1 9AH",
+    "longitude": -0.09047943961003727,
+    "latitude": 51.505592979667306,
+    "venue_name": "Borough Market",
+    "image_url": "https://boroughmarket.org.uk/wp-content/uploads/2024/03/Easter-Market-Explorers-scaled.jpg",
+    "tickets_url": "https://boroughmarket.org.uk/events/market-explorers-garden-spring-half-term/",
+    "url": "https://boroughmarket.org.uk/events/market-explorers-garden-spring-half-term/",
+    "start_date": "2027-02-16 11:00:00",
+    "end_date": "2027-02-16 15:00:00",
+    "category": 5
+  },
+  {
+    "id": 3890004496,
+    "title": "Market Explorers Garden – Spring half term",
+    "description": "<p>Free activities for young children during the spring half term week</p>",
+    "address": "Borough Market, London, SE1 9AH",
+    "longitude": -0.09047943961003727,
+    "latitude": 51.505592979667306,
+    "venue_name": "Borough Market",
+    "image_url": "https://boroughmarket.org.uk/wp-content/uploads/2024/03/Easter-Market-Explorers-scaled.jpg",
+    "tickets_url": "https://boroughmarket.org.uk/events/market-explorers-garden-spring-half-term/",
+    "url": "https://boroughmarket.org.uk/events/market-explorers-garden-spring-half-term/",
+    "start_date": "2027-02-17 11:00:00",
+    "end_date": "2027-02-17 15:00:00",
+    "category": 5
+  },
+  {
+    "id": 3978242100,
+    "title": "Market Explorers Garden – Spring half term",
+    "description": "<p>Free activities for young children during the spring half term week</p>",
+    "address": "Borough Market, London, SE1 9AH",
+    "longitude": -0.09047943961003727,
+    "latitude": 51.505592979667306,
+    "venue_name": "Borough Market",
+    "image_url": "https://boroughmarket.org.uk/wp-content/uploads/2024/03/Easter-Market-Explorers-scaled.jpg",
+    "tickets_url": "https://boroughmarket.org.uk/events/market-explorers-garden-spring-half-term/",
+    "url": "https://boroughmarket.org.uk/events/market-explorers-garden-spring-half-term/",
+    "start_date": "2027-02-18 11:00:00",
+    "end_date": "2027-02-18 15:00:00",
+    "category": 5
+  }
+]
