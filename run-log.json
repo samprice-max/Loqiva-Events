@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-04T14:49:59.698Z",
+    "hub": "Bankside",
+    "venues": [
+      {
+        "venue": "Bird & Blend Tea Co.",
+        "url": "https://prod.experiencesapp.com/api/public/getAggregateAvailability?shop=bird-and-blend-tea.myshopify.com",
+        "filename": "bankside-bird-blend-tea-co.json",
+        "events": 11,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 11,
+    "errors": [],
+    "duration_seconds": 10
+  },
+  {
     "timestamp": "2026-12-04T14:13:05.065Z",
     "hub": "Bankside",
     "venues": [
@@ -1707,21 +1723,5 @@
     "total_events": 114,
     "errors": [],
     "duration_seconds": 198
-  },
-  {
-    "timestamp": "2026-10-23T15:54:33.048Z",
-    "hub": "Colmore",
-    "venues": [
-      {
-        "venue": "F1 Arcade Birmingham",
-        "url": "https://birmingham.events.f1arcade.com/",
-        "filename": "colmore-f1-arcade-birmingham.json",
-        "events": 16,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 16,
-    "errors": [],
-    "duration_seconds": 6
   }
 ]
