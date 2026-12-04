@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-04T12:50:36.407Z",
+    "hub": "Bankside",
+    "venues": [
+      {
+        "venue": "The Southwark Tavern",
+        "url": "https://the-southwark-tavern-events.designmynight.com/",
+        "filename": "bankside-the-southwark-tavern.json",
+        "events": 56,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 56,
+    "errors": [],
+    "duration_seconds": 2
+  },
+  {
     "timestamp": "2026-12-04T12:44:47.776Z",
     "hub": "Bankside",
     "venues": [
@@ -1691,13 +1707,5 @@
     "total_events": 0,
     "errors": [],
     "duration_seconds": 9
-  },
-  {
-    "timestamp": "2026-10-23T15:23:20.599Z",
-    "hub": "Colmore",
-    "venues": [],
-    "total_events": 0,
-    "errors": [],
-    "duration_seconds": 3
   }
 ]
