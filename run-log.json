@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-04T12:30:17.975Z",
+    "hub": "Bankside",
+    "venues": [
+      {
+        "venue": "Hypha Studios Southbank",
+        "url": "https://www.tickettailor.com/all-tickets-by-date/hyphastudios/",
+        "filename": "bankside-hypha-studios-southbank.json",
+        "events": 8,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 8,
+    "errors": [],
+    "duration_seconds": 6
+  },
+  {
     "timestamp": "2026-12-04T12:27:22.331Z",
     "hub": "Bankside",
     "venues": [
@@ -1675,21 +1691,5 @@
     "total_events": 53,
     "errors": [],
     "duration_seconds": 320
-  },
-  {
-    "timestamp": "2026-10-23T14:50:31.974Z",
-    "hub": "Colmore",
-    "venues": [
-      {
-        "venue": "St Philip's Cathedral",
-        "url": "https://birminghamcathedral.com/whats-on/",
-        "filename": "colmore-st-philip-s-cathedral.json",
-        "events": 80,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 80,
-    "errors": [],
-    "duration_seconds": 3
   }
 ]
