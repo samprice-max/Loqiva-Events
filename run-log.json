@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-04T15:55:00.176Z",
+    "hub": "Colchester",
+    "venues": [
+      {
+        "venue": "Charter Hall",
+        "url": "https://colchester-events.co.uk/whats-on/?venue_filter=Charter+Hall",
+        "filename": "colchester-charter-hall.json",
+        "events": 93,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 93,
+    "errors": [],
+    "duration_seconds": 47
+  },
+  {
     "timestamp": "2026-12-04T15:42:49.166Z",
     "hub": "Colchester",
     "venues": [],
@@ -1589,42 +1605,5 @@
       }
     ],
     "duration_seconds": 65
-  },
-  {
-    "timestamp": "2026-10-25T23:16:36.699Z",
-    "hub": "Stirling",
-    "venues": [
-      {
-        "venue": "The Albert Halls",
-        "url": "https://stirlingevents.org/whats-on/venue/albert-halls/",
-        "filename": "stirling-the-albert-halls.json",
-        "events": 32,
-        "status": "healthy"
-      },
-      {
-        "venue": "Tolbooth",
-        "url": "https://stirlingevents.org/whats-on/venue/tolbooth/",
-        "filename": "stirling-tolbooth.json",
-        "events": 47,
-        "status": "healthy"
-      },
-      {
-        "venue": "Macrobert Arts Centre",
-        "url": "https://www.macrobertartscentre.org/whats-on/",
-        "filename": "stirling-macrobert-arts-centre.json",
-        "events": 104,
-        "status": "healthy"
-      },
-      {
-        "venue": "Fubar",
-        "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/",
-        "filename": "stirling-fubar.json",
-        "events": 13,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 196,
-    "errors": [],
-    "duration_seconds": 994
   }
 ]
