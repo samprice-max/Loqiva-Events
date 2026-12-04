@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-04T12:33:09.090Z",
+    "hub": "Bankside",
+    "venues": [
+      {
+        "venue": "Hypha Studios Southbank",
+        "url": "https://www.tickettailor.com/all-tickets-by-date/hyphastudios/",
+        "filename": "bankside-hypha-studios-southbank.json",
+        "events": 8,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 8,
+    "errors": [],
+    "duration_seconds": 6
+  },
+  {
     "timestamp": "2026-12-04T12:30:17.975Z",
     "hub": "Bankside",
     "venues": [
@@ -1675,21 +1691,5 @@
     "total_events": 0,
     "errors": [],
     "duration_seconds": 9
-  },
-  {
-    "timestamp": "2026-10-23T15:14:13.057Z",
-    "hub": "Colmore",
-    "venues": [
-      {
-        "venue": "Loki Great Western Arcade",
-        "url": "https://www.lokiwine.co.uk/birmingham/",
-        "filename": "colmore-loki-great-western-arcade.json",
-        "events": 53,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 53,
-    "errors": [],
-    "duration_seconds": 320
   }
 ]
