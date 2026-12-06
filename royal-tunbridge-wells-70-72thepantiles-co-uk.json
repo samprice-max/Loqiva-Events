@@ -1,23 +1,8 @@
 [
   {
-    "id": 2680925094,
-    "title": "Open Mic: Singers Night",
-    "description": "<p><strong>How the Night Works</strong></p><p>A welcoming evening for all vocalists, from beginners to pros! Sing with live piano accompaniment by Roger Lewin in a fun, supportive atmosphere. Bring sheet music, backing tracks, or your own original songs. Great vibes, great music, and great food – come sing or just enjoy the show!</p><p><strong>Entry &amp; Contact</strong></p><p>Entry £5 for singers and listeners. Questions? Email <strong><a href=\"mailto:singersnight@yahoo.com\" rel=\"noopener\">singersnight@yahoo.com</a></strong>.</p>",
-    "address": "The Grey Lady, 70-72 The Pantiles, Royal Tunbridge Wells, TN2 5TW",
-    "longitude": 0.256977,
-    "latitude": 51.125551,
-    "venue_name": "The Grey Lady",
-    "image_url": "https://media.70-72thepantiles.co.uk/wp-content/uploads/2026/01/06202717/IMG_9624-724x1024.jpeg",
-    "tickets_url": "https://www.70-72thepantiles.co.uk/event/open-mic-singers-night-10/",
-    "url": "https://www.70-72thepantiles.co.uk/event/open-mic-singers-night-10/",
-    "start_date": "2026-12-01 19:00:00",
-    "end_date": "2026-12-01 22:00:00",
-    "category": 12
-  },
-  {
-    "id": 2508412082,
-    "title": "The Grey Lady Sessions: Afternoon — Lineup TBC",
-    "description": "<p></p>",
+    "id": 3471576303,
+    "title": "The Grey Lady Sessions: Noble Jacks (Duo) — Afternoon (Sold Out)",
+    "description": "<p>Paul Dunton presents The Grey Lady Sessions, celebrating twenty years, with Noble Jacks (Duo).</p><p><strong>The afternoon show is sold out.</strong> Tickets are still available for the <a href=\"/event/grey-lady-sessions-3/\">evening show</a> (doors 6.15pm, music from 7pm).</p>",
     "address": "The Grey Lady, 70-72 The Pantiles, Royal Tunbridge Wells, TN2 5TW",
     "longitude": 0.256977,
     "latitude": 51.125551,
@@ -30,15 +15,15 @@
     "category": 25
   },
   {
-    "id": 1107195689,
-    "title": "The Grey Lady Sessions: Evening — Lineup TBC",
-    "description": "<p></p>",
+    "id": 134126737,
+    "title": "The Grey Lady Sessions: Noble Jacks (Duo) — Evening",
+    "description": "<p>Paul Dunton presents The Grey Lady Sessions, celebrating twenty years, with Noble Jacks (Duo).</p><p>Evening show: doors 6.15pm, music from 7pm. Advance tickets £25 plus booking fee, sold by Paul Dunton through Eventbrite.</p>",
     "address": "The Grey Lady, 70-72 The Pantiles, Royal Tunbridge Wells, TN2 5TW",
     "longitude": 0.256977,
     "latitude": 51.125551,
     "venue_name": "The Grey Lady",
-    "image_url": null,
-    "tickets_url": "https://www.70-72thepantiles.co.uk/event/grey-lady-sessions-3/",
+    "image_url": "https://media.70-72thepantiles.co.uk/wp-content/uploads/2026/11/30013004/tgl-13dec26-noble-jacks-evening.jpg",
+    "tickets_url": "https://www.eventbrite.co.uk/e/the-grey-lady-sessions-noble-jacks-duo-evening-show-tickets-2001092438351",
     "url": "https://www.70-72thepantiles.co.uk/event/grey-lady-sessions-3/",
     "start_date": "2026-12-13 19:00:00",
     "end_date": "2026-12-13 22:00:00",
@@ -57,6 +42,21 @@
     "url": "https://www.70-72thepantiles.co.uk/event/grey-lady-sessions-4/",
     "start_date": "2026-12-20 19:00:00",
     "end_date": "2026-12-20 22:00:00",
+    "category": 25
+  },
+  {
+    "id": 2800447150,
+    "title": "Christmas Singalong with Michael Bascom",
+    "description": "<p class=\"wp-block-paragraph\">Get into the festive spirit with Michael Bascom&#8217;s Christmas Singalong at The Grey Lady. Michael leads an evening of Christmas classics and crowd favourites, and you&#8217;re invited to sing along. Doors 19:30, music from 20:00.</p>",
+    "address": "The Grey Lady, 70-72 The Pantiles, Royal Tunbridge Wells, TN2 5TW",
+    "longitude": 0.256977,
+    "latitude": 51.125551,
+    "venue_name": "The Grey Lady",
+    "image_url": "https://media.70-72thepantiles.co.uk/wp-content/uploads/2026/12/05073600/michael-singalong-1024x1005.jpeg",
+    "tickets_url": "https://www.70-72thepantiles.co.uk/event/christmas-singalong-with-michael-bascom/",
+    "url": "https://www.70-72thepantiles.co.uk/event/christmas-singalong-with-michael-bascom/",
+    "start_date": "2026-12-23 20:00:00",
+    "end_date": "2026-12-23 22:00:00",
     "category": 25
   },
   {
@@ -165,6 +165,21 @@
     "category": 25
   },
   {
+    "id": 1277297270,
+    "title": "TW Comedy Open Mic (Dom Johnson)",
+    "description": "<p class=\"wp-block-paragraph\">Comedy open mic and practice night. Free to watch; bar downstairs.</p>",
+    "address": "The Grey Lady, 70-72 The Pantiles, Royal Tunbridge Wells, TN2 5TW",
+    "longitude": 0.256977,
+    "latitude": 51.125551,
+    "venue_name": "The Grey Lady",
+    "image_url": null,
+    "tickets_url": "https://www.70-72thepantiles.co.uk/event/tw-comedy-open-mic-dom-johnson/",
+    "url": "https://www.70-72thepantiles.co.uk/event/tw-comedy-open-mic-dom-johnson/",
+    "start_date": "2027-01-12 19:00:00",
+    "end_date": "2027-01-12 21:00:00",
+    "category": 3
+  },
+  {
     "id": 929205881,
     "title": "The Grey Lady Sessions: Lineup TBC",
     "description": "<p class=\"wp-block-paragraph\">Line-up to be confirmed.</p>",
@@ -203,8 +218,8 @@
     "latitude": 51.125551,
     "venue_name": "The Grey Lady",
     "image_url": "https://media.70-72thepantiles.co.uk/wp-content/uploads/2026/11/29025258/amma-28jan-2027-hale-hill-683x1024.jpg",
-    "tickets_url": "https://www.ammaevents.co.uk/event-details/psychic-mediumship-evening-with-andy-gemini-3",
-    "url": "https://www.70-72thepantiles.co.uk/event/psychic-mediumship-evening-with-andy-gemini-2/",
+    "tickets_url": "https://www.ammaevents.co.uk/event-details/mediumship-evening-with-david-hale-charlotte-hill-tunbridge-wells",
+    "url": "https://www.70-72thepantiles.co.uk/event/mediumship-evening-with-david-hale-charlotte-hill/",
     "start_date": "2027-01-28 19:00:00",
     "end_date": "2027-01-28 22:30:00",
     "category": 23
@@ -282,6 +297,36 @@
     "url": "https://www.70-72thepantiles.co.uk/event/next-stop-comedy-live-stand-up/",
     "start_date": "2027-02-12 20:00:00",
     "end_date": "2027-02-12 22:00:00",
+    "category": 3
+  },
+  {
+    "id": 3759937669,
+    "title": "TW Comedy (Dom Johnson)",
+    "description": "<p class=\"wp-block-paragraph\">Date pencilled in</p>",
+    "address": "The Grey Lady, 70-72 The Pantiles, Royal Tunbridge Wells, TN2 5TW",
+    "longitude": 0.256977,
+    "latitude": 51.125551,
+    "venue_name": "The Grey Lady",
+    "image_url": null,
+    "tickets_url": "https://www.70-72thepantiles.co.uk/event/tw-comedy-dom-johnson-3/",
+    "url": "https://www.70-72thepantiles.co.uk/event/tw-comedy-dom-johnson-3/",
+    "start_date": "2027-02-18 19:00:00",
+    "end_date": "2027-02-18 23:30:00",
+    "category": 3
+  },
+  {
+    "id": 1082514963,
+    "title": "TW Comedy Open Mic (Dom Johnson)",
+    "description": "<p class=\"wp-block-paragraph\">Comedy open mic and practice night. Free to watch; bar downstairs.</p>",
+    "address": "The Grey Lady, 70-72 The Pantiles, Royal Tunbridge Wells, TN2 5TW",
+    "longitude": 0.256977,
+    "latitude": 51.125551,
+    "venue_name": "The Grey Lady",
+    "image_url": null,
+    "tickets_url": "https://www.70-72thepantiles.co.uk/event/tw-comedy-open-mic-dom-johnson-2/",
+    "url": "https://www.70-72thepantiles.co.uk/event/tw-comedy-open-mic-dom-johnson-2/",
+    "start_date": "2027-02-23 19:00:00",
+    "end_date": "2027-02-23 21:00:00",
     "category": 3
   },
   {
@@ -420,6 +465,36 @@
     "category": 12
   },
   {
+    "id": 651578190,
+    "title": "TW Comedy Open Mic (Dom Johnson)",
+    "description": "<p class=\"wp-block-paragraph\">Comedy open mic and practice night. Free to watch; bar downstairs.</p>",
+    "address": "The Grey Lady, 70-72 The Pantiles, Royal Tunbridge Wells, TN2 5TW",
+    "longitude": 0.256977,
+    "latitude": 51.125551,
+    "venue_name": "The Grey Lady",
+    "image_url": null,
+    "tickets_url": "https://www.70-72thepantiles.co.uk/event/tw-comedy-open-mic-dom-johnson-3/",
+    "url": "https://www.70-72thepantiles.co.uk/event/tw-comedy-open-mic-dom-johnson-3/",
+    "start_date": "2027-05-18 19:00:00",
+    "end_date": "2027-05-18 21:00:00",
+    "category": 3
+  },
+  {
+    "id": 1279925982,
+    "title": "TW Comedy (Dom Johnson)",
+    "description": "<p class=\"wp-block-paragraph\">Date pencilled in</p>",
+    "address": "The Grey Lady, 70-72 The Pantiles, Royal Tunbridge Wells, TN2 5TW",
+    "longitude": 0.256977,
+    "latitude": 51.125551,
+    "venue_name": "The Grey Lady",
+    "image_url": null,
+    "tickets_url": "https://www.70-72thepantiles.co.uk/event/tw-comedy-dom-johnson-4/",
+    "url": "https://www.70-72thepantiles.co.uk/event/tw-comedy-dom-johnson-4/",
+    "start_date": "2027-05-20 19:00:00",
+    "end_date": "2027-05-20 23:30:00",
+    "category": 3
+  },
+  {
     "id": 313817995,
     "title": "Open Mic: Singers Night",
     "description": "<p><strong>How the Night Works</strong></p><p>A welcoming evening for all vocalists, from beginners to pros! Sing with live piano accompaniment by Roger Lewin in a fun, supportive atmosphere. Bring sheet music, backing tracks, or your own original songs. Great vibes, great music, and great food – come sing or just enjoy the show!</p><p><strong>Entry &amp; Contact</strong></p><p>Entry £5 for singers and listeners. Questions? Email <strong><a href=\"mailto:singersnight@yahoo.com\" rel=\"noopener\">singersnight@yahoo.com</a></strong>.</p>",
@@ -435,6 +510,21 @@
     "category": 12
   },
   {
+    "id": 1811669530,
+    "title": "TW Comedy Open Mic (Dom Johnson)",
+    "description": "<p class=\"wp-block-paragraph\">Comedy open mic and practice night. Free to watch; bar downstairs.</p>",
+    "address": "The Grey Lady, 70-72 The Pantiles, Royal Tunbridge Wells, TN2 5TW",
+    "longitude": 0.256977,
+    "latitude": 51.125551,
+    "venue_name": "The Grey Lady",
+    "image_url": null,
+    "tickets_url": "https://www.70-72thepantiles.co.uk/event/tw-comedy-open-mic-dom-johnson-4/",
+    "url": "https://www.70-72thepantiles.co.uk/event/tw-comedy-open-mic-dom-johnson-4/",
+    "start_date": "2027-06-29 19:00:00",
+    "end_date": "2027-06-29 21:00:00",
+    "category": 3
+  },
+  {
     "id": 2342796729,
     "title": "The Grey Lady Sessions: Lineup TBC",
     "description": "<p class=\"wp-block-paragraph\">Line-up to be confirmed.</p>",
@@ -448,6 +538,21 @@
     "start_date": "2027-08-22 19:00:00",
     "end_date": "2027-08-22 23:30:00",
     "category": 25
+  },
+  {
+    "id": 2069737488,
+    "title": "TW Comedy Open Mic (Dom Johnson)",
+    "description": "<p class=\"wp-block-paragraph\">Comedy open mic and practice night. Free to watch; bar downstairs.</p>",
+    "address": "The Grey Lady, 70-72 The Pantiles, Royal Tunbridge Wells, TN2 5TW",
+    "longitude": 0.256977,
+    "latitude": 51.125551,
+    "venue_name": "The Grey Lady",
+    "image_url": null,
+    "tickets_url": "https://www.70-72thepantiles.co.uk/event/tw-comedy-open-mic-dom-johnson-5/",
+    "url": "https://www.70-72thepantiles.co.uk/event/tw-comedy-open-mic-dom-johnson-5/",
+    "start_date": "2027-09-14 19:00:00",
+    "end_date": "2027-09-14 21:00:00",
+    "category": 3
   },
   {
     "id": 526837501,
@@ -478,5 +583,20 @@
     "start_date": "2027-10-15 19:00:00",
     "end_date": "2027-10-15 23:30:00",
     "category": 25
+  },
+  {
+    "id": 1447191402,
+    "title": "TW Comedy Open Mic (Dom Johnson)",
+    "description": "<p class=\"wp-block-paragraph\">Comedy open mic and practice night. Free to watch; bar downstairs.</p>",
+    "address": "The Grey Lady, 70-72 The Pantiles, Royal Tunbridge Wells, TN2 5TW",
+    "longitude": 0.256977,
+    "latitude": 51.125551,
+    "venue_name": "The Grey Lady",
+    "image_url": null,
+    "tickets_url": "https://www.70-72thepantiles.co.uk/event/tw-comedy-open-mic-dom-johnson-6/",
+    "url": "https://www.70-72thepantiles.co.uk/event/tw-comedy-open-mic-dom-johnson-6/",
+    "start_date": "2027-11-23 19:00:00",
+    "end_date": "2027-11-23 21:00:00",
+    "category": 3
   }
 ]
