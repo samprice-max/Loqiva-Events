@@ -1,5 +1,84 @@
 [
   {
+    "timestamp": "2026-12-06T23:00:31.180Z",
+    "hub": "Inverness",
+    "venues": [
+      {
+        "venue": "Johnny Foxes",
+        "url": "https://foxes.johnnyfoxes.co.uk/entertainment-at-foxes/",
+        "filename": "inverness-foxes-johnnyfoxes-co-uk.json",
+        "events": 26,
+        "status": "healthy"
+      },
+      {
+        "venue": "Upstairs",
+        "url": "https://www.upstairsinverness.com/upstairs-whats-on",
+        "filename": "inverness-upstairsinverness-com.json",
+        "events": 10,
+        "status": "healthy"
+      },
+      {
+        "venue": "An Seòmar",
+        "url": "https://www.anseomar.com/what-is-on",
+        "filename": "inverness-anseomar-com.json",
+        "events": 7,
+        "status": "healthy"
+      },
+      {
+        "venue": "Sarens PSG Stadium",
+        "url": "https://ictfc.com/calendar/fixtures/",
+        "filename": "inverness-ictfc-com.json",
+        "events": 10,
+        "status": "healthy"
+      },
+      {
+        "venue": "The Malt Room",
+        "url": "https://www.themaltroom.co.uk/shop",
+        "filename": "inverness-themaltroom-co-uk.json",
+        "events": 1,
+        "status": "low"
+      },
+      {
+        "venue": "Hootananny",
+        "url": "https://hootanannyinverness.co.uk/live-music/",
+        "filename": "inverness-hootanannyinverness-co-uk.json",
+        "events": 14,
+        "status": "healthy"
+      },
+      {
+        "venue": "The Imperial",
+        "url": "https://theimperialpub.com/football-2-2",
+        "filename": "inverness-theimperialpub-com.json",
+        "events": 6,
+        "status": "healthy"
+      },
+      {
+        "venue": "MacGregor's",
+        "url": "https://www.macgregorsbars.com/live-music",
+        "filename": "inverness-macgregorsbars-com.json",
+        "events": 149,
+        "status": "healthy"
+      },
+      {
+        "venue": "Cultarlann Inbhir Nis",
+        "url": "https://cultarlann.scot/whats-on/",
+        "filename": "inverness-cultarlann-scot.json",
+        "events": 204,
+        "status": "healthy"
+      },
+      {
+        "venue": "Inverness Castle",
+        "url": "https://invernesscastle.scot/whats-on",
+        "filename": "inverness-invernesscastle-scot.json",
+        "events": 33,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 460,
+    "errors": [],
+    "duration_seconds": 28
+  },
+  {
     "timestamp": "2026-12-04T16:03:25.112Z",
     "hub": "Colchester",
     "venues": [
@@ -1361,42 +1440,5 @@
     "total_events": 259,
     "errors": [],
     "duration_seconds": 33
-  },
-  {
-    "timestamp": "2026-11-08T23:23:42.745Z",
-    "hub": "Stirling",
-    "venues": [
-      {
-        "venue": "The Albert Halls",
-        "url": "https://stirlingevents.org/whats-on/venue/albert-halls/",
-        "filename": "stirling-the-albert-halls.json",
-        "events": 29,
-        "status": "healthy"
-      },
-      {
-        "venue": "Tolbooth",
-        "url": "https://stirlingevents.org/whats-on/venue/tolbooth/",
-        "filename": "stirling-tolbooth.json",
-        "events": 40,
-        "status": "healthy"
-      },
-      {
-        "venue": "Macrobert Arts Centre",
-        "url": "https://www.macrobertartscentre.org/whats-on/",
-        "filename": "stirling-macrobert-arts-centre.json",
-        "events": 83,
-        "status": "healthy"
-      },
-      {
-        "venue": "Fubar",
-        "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/",
-        "filename": "stirling-fubar.json",
-        "events": 17,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 169,
-    "errors": [],
-    "duration_seconds": 1421
   }
 ]
