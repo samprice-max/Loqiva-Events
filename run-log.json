@@ -1,5 +1,54 @@
 [
   {
+    "timestamp": "2026-12-06T23:01:00.358Z",
+    "hub": "Harborne",
+    "venues": [
+      {
+        "venue": "St John's Church Harborne",
+        "url": "https://stjohns.churchsuite.com/embed/calendar/json",
+        "filename": "harborne-stjohns-churchsuite-com.json",
+        "events": 163,
+        "status": "healthy"
+      },
+      {
+        "venue": "White Horse Harborne",
+        "url": "http://www.whitehorseharborne.com/Live-Music.html",
+        "filename": "harborne-whitehorseharborne-com.json",
+        "events": 0,
+        "status": "empty"
+      },
+      {
+        "venue": "Harborne Pool & Fitness Centre",
+        "url": "https://www.placesleisure.org/centres/harborne-pool-and-fitness-centre/",
+        "filename": "harborne-placesleisure-org.json",
+        "events": 35,
+        "status": "healthy"
+      },
+      {
+        "venue": "Harborne Golf Club",
+        "url": "https://www.harbornegolfclub.org.uk/opens",
+        "filename": "harborne-harbornegolfclub-org-uk.json",
+        "events": 11,
+        "status": "healthy"
+      },
+      {
+        "venue": "Barefoot Yoga Harborne",
+        "url": "https://momence.com/u/barefoot-birmingham-LwZpQe",
+        "filename": "harborne-momence-com.json",
+        "events": 147,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 356,
+    "errors": [
+      {
+        "url": "https://www.craftunionpubs.com/harborne-stores-birmingham/sport",
+        "error": "JSON parse failed: Unexpected token 'R', \"Redirecting...\n\" is not valid JSON"
+      }
+    ],
+    "duration_seconds": 57
+  },
+  {
     "timestamp": "2026-12-06T23:00:31.180Z",
     "hub": "Inverness",
     "venues": [
@@ -1354,91 +1403,5 @@
     "total_events": 736,
     "errors": [],
     "duration_seconds": 136
-  },
-  {
-    "timestamp": "2026-11-15T23:00:36.122Z",
-    "hub": "Inverness",
-    "venues": [
-      {
-        "venue": "Johnny Foxes",
-        "url": "https://foxes.johnnyfoxes.co.uk/entertainment-at-foxes/",
-        "filename": "inverness-foxes-johnnyfoxes-co-uk.json",
-        "events": 16,
-        "status": "healthy"
-      },
-      {
-        "venue": "Upstairs",
-        "url": "https://www.upstairsinverness.com/upstairs-whats-on",
-        "filename": "inverness-upstairsinverness-com.json",
-        "events": 10,
-        "status": "healthy"
-      },
-      {
-        "venue": "An Seòmar",
-        "url": "https://www.anseomar.com/what-is-on",
-        "filename": "inverness-anseomar-com.json",
-        "events": 14,
-        "status": "healthy"
-      },
-      {
-        "venue": "Sarens PSG Stadium",
-        "url": "https://ictfc.com/calendar/fixtures/",
-        "filename": "inverness-ictfc-com.json",
-        "events": 11,
-        "status": "healthy"
-      },
-      {
-        "venue": "The Malt Room",
-        "url": "https://www.themaltroom.co.uk/shop",
-        "filename": "inverness-themaltroom-co-uk.json",
-        "events": 1,
-        "status": "low"
-      },
-      {
-        "venue": "Hootananny",
-        "url": "https://hootanannyinverness.co.uk/live-music/",
-        "filename": "inverness-hootanannyinverness-co-uk.json",
-        "events": 15,
-        "status": "healthy"
-      },
-      {
-        "venue": "The Imperial",
-        "url": "https://theimperialpub.com/football-2-2",
-        "filename": "inverness-theimperialpub-com.json",
-        "events": 19,
-        "status": "healthy"
-      },
-      {
-        "venue": "The Botanic House",
-        "url": "https://www.thebotanic.co.uk/events",
-        "filename": "inverness-thebotanic-co-uk.json",
-        "events": 1,
-        "status": "low"
-      },
-      {
-        "venue": "MacGregor's",
-        "url": "https://www.macgregorsbars.com/live-music",
-        "filename": "inverness-macgregorsbars-com.json",
-        "events": 124,
-        "status": "healthy"
-      },
-      {
-        "venue": "Cultarlann Inbhir Nis",
-        "url": "https://cultarlann.scot/whats-on/",
-        "filename": "inverness-cultarlann-scot.json",
-        "events": 7,
-        "status": "healthy"
-      },
-      {
-        "venue": "Inverness Castle",
-        "url": "https://invernesscastle.scot/whats-on",
-        "filename": "inverness-invernesscastle-scot.json",
-        "events": 41,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 259,
-    "errors": [],
-    "duration_seconds": 33
   }
 ]
