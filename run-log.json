@@ -1,5 +1,42 @@
 [
   {
+    "timestamp": "2026-12-06T23:10:19.967Z",
+    "hub": "Stirling",
+    "venues": [
+      {
+        "venue": "The Albert Halls",
+        "url": "https://stirlingevents.org/whats-on/venue/albert-halls/",
+        "filename": "stirling-the-albert-halls.json",
+        "events": 35,
+        "status": "healthy"
+      },
+      {
+        "venue": "Tolbooth",
+        "url": "https://stirlingevents.org/whats-on/venue/tolbooth/",
+        "filename": "stirling-tolbooth.json",
+        "events": 41,
+        "status": "healthy"
+      },
+      {
+        "venue": "Macrobert Arts Centre",
+        "url": "https://www.macrobertartscentre.org/whats-on/",
+        "filename": "stirling-macrobert-arts-centre.json",
+        "events": 130,
+        "status": "healthy"
+      },
+      {
+        "venue": "Fubar",
+        "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/",
+        "filename": "stirling-fubar.json",
+        "events": 16,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 222,
+    "errors": [],
+    "duration_seconds": 617
+  },
+  {
     "timestamp": "2026-12-06T23:01:36.294Z",
     "hub": "Royal Tunbridge Wells",
     "venues": [
@@ -1352,54 +1389,5 @@
     "total_events": 160,
     "errors": [],
     "duration_seconds": 1187
-  },
-  {
-    "timestamp": "2026-11-15T23:03:07.046Z",
-    "hub": "Harborne",
-    "venues": [
-      {
-        "venue": "St John's Church Harborne",
-        "url": "https://stjohns.churchsuite.com/embed/calendar/json",
-        "filename": "harborne-stjohns-churchsuite-com.json",
-        "events": 161,
-        "status": "healthy"
-      },
-      {
-        "venue": "White Horse Harborne",
-        "url": "http://www.whitehorseharborne.com/Live-Music.html",
-        "filename": "harborne-whitehorseharborne-com.json",
-        "events": 0,
-        "status": "empty"
-      },
-      {
-        "venue": "Harborne Pool & Fitness Centre",
-        "url": "https://www.placesleisure.org/centres/harborne-pool-and-fitness-centre/",
-        "filename": "harborne-placesleisure-org.json",
-        "events": 38,
-        "status": "healthy"
-      },
-      {
-        "venue": "Harborne Golf Club",
-        "url": "https://www.harbornegolfclub.org.uk/opens",
-        "filename": "harborne-harbornegolfclub-org-uk.json",
-        "events": 11,
-        "status": "healthy"
-      },
-      {
-        "venue": "Barefoot Yoga Harborne",
-        "url": "https://momence.com/u/barefoot-birmingham-LwZpQe",
-        "filename": "harborne-momence-com.json",
-        "events": 152,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 362,
-    "errors": [
-      {
-        "url": "https://www.craftunionpubs.com/harborne-stores-birmingham/sport",
-        "error": "JSON parse failed: Unexpected token 'R', \"Redirecting...\n\" is not valid JSON"
-      }
-    ],
-    "duration_seconds": 184
   }
 ]
