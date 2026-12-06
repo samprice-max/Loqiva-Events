@@ -1,5 +1,42 @@
 [
   {
+    "timestamp": "2026-12-06T23:13:58.857Z",
+    "hub": "Colmore",
+    "venues": [
+      {
+        "venue": "Hotel du Vin Birmingham",
+        "url": "https://fp.sevenrooms.com/events/birminghamhotelduvinbistro",
+        "filename": "colmore-hotel-du-vin-birmingham.json",
+        "events": 14,
+        "status": "healthy"
+      },
+      {
+        "venue": "St Philip's Cathedral",
+        "url": "https://birminghamcathedral.com/whats-on/",
+        "filename": "colmore-st-philip-s-cathedral.json",
+        "events": 73,
+        "status": "healthy"
+      },
+      {
+        "venue": "F1 Arcade Birmingham",
+        "url": "https://birmingham.events.f1arcade.com/",
+        "filename": "colmore-f1-arcade-birmingham.json",
+        "events": 3,
+        "status": "healthy"
+      },
+      {
+        "venue": "Birmingham Town Hall",
+        "url": "https://bmusic.co.uk/whats-on",
+        "filename": "colmore-birmingham-town-hall.json",
+        "events": 102,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 192,
+    "errors": [],
+    "duration_seconds": 835
+  },
+  {
     "timestamp": "2026-12-06T23:10:19.967Z",
     "hub": "Stirling",
     "venues": [
@@ -1352,42 +1389,5 @@
     "total_events": 257,
     "errors": [],
     "duration_seconds": 1294
-  },
-  {
-    "timestamp": "2026-11-15T23:19:50.847Z",
-    "hub": "Stirling",
-    "venues": [
-      {
-        "venue": "The Albert Halls",
-        "url": "https://stirlingevents.org/whats-on/venue/albert-halls/",
-        "filename": "stirling-the-albert-halls.json",
-        "events": 29,
-        "status": "healthy"
-      },
-      {
-        "venue": "Tolbooth",
-        "url": "https://stirlingevents.org/whats-on/venue/tolbooth/",
-        "filename": "stirling-tolbooth.json",
-        "events": 39,
-        "status": "healthy"
-      },
-      {
-        "venue": "Macrobert Arts Centre",
-        "url": "https://www.macrobertartscentre.org/whats-on/",
-        "filename": "stirling-macrobert-arts-centre.json",
-        "events": 74,
-        "status": "healthy"
-      },
-      {
-        "venue": "Fubar",
-        "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/",
-        "filename": "stirling-fubar.json",
-        "events": 18,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 160,
-    "errors": [],
-    "duration_seconds": 1187
   }
 ]
