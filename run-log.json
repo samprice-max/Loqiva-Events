@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-09T13:43:48.018Z",
+    "hub": "Colchester",
+    "venues": [
+      {
+        "venue": "Firstsite",
+        "url": "https://firstsite.uk/whats-on/",
+        "filename": "colchester-firstsite.json",
+        "events": 91,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 91,
+    "errors": [],
+    "duration_seconds": 8
+  },
+  {
     "timestamp": "2026-12-09T13:43:05.699Z",
     "hub": "Colchester",
     "venues": [
@@ -1136,21 +1152,5 @@
     "total_events": 26,
     "errors": [],
     "duration_seconds": 5
-  },
-  {
-    "timestamp": "2026-11-26T16:56:37.071Z",
-    "hub": "Bankside",
-    "venues": [
-      {
-        "venue": "Southwark Cathedral",
-        "url": "https://cathedral.southwark.anglican.org/whats-on/",
-        "filename": "bankside-southwark-cathedral.json",
-        "events": 30,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 30,
-    "errors": [],
-    "duration_seconds": 3
   }
 ]
