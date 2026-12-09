@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-09T11:03:33.907Z",
+    "hub": "Colchester",
+    "venues": [
+      {
+        "venue": "Colchester Arts Centre",
+        "url": "https://colchesterartscentre.com/events/",
+        "filename": "colchester-colchester-arts-centre.json",
+        "events": 164,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 164,
+    "errors": [],
+    "duration_seconds": 3
+  },
+  {
     "timestamp": "2026-12-06T23:13:58.857Z",
     "hub": "Colmore",
     "venues": [
@@ -1345,49 +1361,5 @@
     "total_events": 39,
     "errors": [],
     "duration_seconds": 7
-  },
-  {
-    "timestamp": "2026-11-15T23:21:37.168Z",
-    "hub": "Colmore",
-    "venues": [
-      {
-        "venue": "Hotel du Vin Birmingham",
-        "url": "https://fp.sevenrooms.com/events/birminghamhotelduvinbistro",
-        "filename": "colmore-hotel-du-vin-birmingham.json",
-        "events": 16,
-        "status": "healthy"
-      },
-      {
-        "venue": "St Philip's Cathedral",
-        "url": "https://birminghamcathedral.com/whats-on/",
-        "filename": "colmore-st-philip-s-cathedral.json",
-        "events": 93,
-        "status": "healthy"
-      },
-      {
-        "venue": "Loki Great Western Arcade",
-        "url": "https://www.lokiwine.co.uk/birmingham/",
-        "filename": "colmore-loki-great-western-arcade.json",
-        "events": 37,
-        "status": "healthy"
-      },
-      {
-        "venue": "F1 Arcade Birmingham",
-        "url": "https://birmingham.events.f1arcade.com/",
-        "filename": "colmore-f1-arcade-birmingham.json",
-        "events": 5,
-        "status": "healthy"
-      },
-      {
-        "venue": "Birmingham Town Hall",
-        "url": "https://bmusic.co.uk/whats-on",
-        "filename": "colmore-birmingham-town-hall.json",
-        "events": 106,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 257,
-    "errors": [],
-    "duration_seconds": 1294
   }
 ]
