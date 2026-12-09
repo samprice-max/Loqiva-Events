@@ -1,5 +1,20 @@
 [
   {
+    "id": 1021923542,
+    "title": "Meet Father Christmas",
+    "description": "<p><strong>SOLD OUT</strong></p><p><strong>Runs 5 December – 23 December</strong></p><p>This event has now sold out. Check out our other Christmas events to see Father Christmas.</p><p>Enjoy a festive experience with Father Christmas as part of your visit to Colchester Castle and create magical family memories together. Sessions are running from 10am (11am on Sundays) to 4.30pm and is suitable for all ages.</p><p>Make Christmas extra special with a visit to Father Christmas in the historic surroundings of Colchester Castle. As part of your festive day out, children can step into a magical grotto, meet Father Christmas and his Castle helpers, share their Christmas wishes and receive a special festive gift.</p><p>Designed to create memorable family moments, this enchanting experience brings the spirit of the season to life within one of Colchester&#8217;s most iconic landmarks. Each child will have the opportunity to speak with Father Christmas and enjoy a magical start to Christmas.</p><p><strong><strong>What to expect</strong></strong></p><p><strong>+ </strong> A personal visit with Father Christmas<br/><strong>+ </strong> Time to share Christmas wishes<br/><strong>+ </strong> A special festive gift for each ticket-holding child<br/><strong>+ </strong> A magical grotto experience within Colchester Castle</p><p><strong><strong>Visiting as a family</strong></strong></p><p>Babies and younger siblings are welcome to accompany families visiting the grotto. Gifts are provided for children with a grotto ticket.</p><p>Adults must accompany children throughout the experience.</p><p><strong><strong>Accessibility and sensory information</strong></strong></p><p>We want every family to enjoy their visit. The grotto is created at the beginning of December, and photographs will be available for visitors who would benefit from seeing the space in advance. If a member of your party has a sensory impairment, please email <strong>museums@colchester.gov.uk</strong> after booking and we will be happy to help.</p><p>For answers to common questions, please see <strong>our Q&amp;A</strong>. Information on facilities, accessibility and how to find us can be found on our <strong>Colchester Castle Access page.</strong></p><p>Don&#8217;t miss this much-loved festive tradition and add a touch of Christmas magic to your Castle visit.</p><div class=\"",
+    "address": "Colchester Castle, Castle Park, Colchester, CO1 1TJ",
+    "longitude": 0.9030884989665519,
+    "latitude": 51.89071540832819,
+    "venue_name": "Colchester Castle",
+    "image_url": "https://colchester.cimuseums.org.uk/wp-content/uploads/2024/09/Untitled-design-12.png",
+    "tickets_url": "https://online1.venpos.net/ConsumerSite/ShowPage?LID=1012&amp;PID=d44bffd6-c8db-4810-9dfc-20ba6a5573b2&amp;LNG=en#PRP",
+    "url": "https://colchester.cimuseums.org.uk/events/meetfatherchristmas/",
+    "start_date": "2026-12-09 10:00:00",
+    "end_date": "2026-12-09 16:30:00",
+    "category": 5
+  },
+  {
     "id": 4071906952,
     "title": "Colchester Castle Open Evening",
     "description": "<p>Celebrate the festive season at Colchester Castle’s free Christmas Open Evening on <strong>Wednesday 9 December 2026, from 3pm to 8pm.</strong></p><p>Explore over 2,000 years of history as you wander through the Castle, enjoy festive refreshments and take in the Christmas decorations throughout the building. It&#8217;s a chance to see the Castle in a different light and enjoy a relaxed evening with family and friends.</p><p>Children can also meet Father Christmas and receive a small gift during a five-minute visit. Booking is not required. Simply drop in and enjoy the evening.</p><p>The Castle can be particularly busy during the Open Evening and queuing may be in operation throughout the event, including for Father Christmas. Before your visit, we recommend reading our <strong>access information page</strong> to find details about getting here, facilities and what to expect on arrival.</p><p>This event is suitable for all ages. Children must be accompanied by an adult.</p><div class=\"",
@@ -41,7 +56,7 @@
     "tickets_url": "https://online1.venpos.net/ConsumerSite/ShowPage?LID=1012&amp;PID=347ddc87-175e-4c5e-b5d1-efbb5e616d06",
     "url": "https://colchester.cimuseums.org.uk/events/evening-father-christmas/",
     "start_date": "2026-12-19 18:15:00",
-    "end_date": "2026-12-19 20:15:00",
+    "end_date": "2026-12-19 20:30:00",
     "category": 5
   },
   {
