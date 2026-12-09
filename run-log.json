@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-09T14:02:16.551Z",
+    "hub": "Colchester",
+    "venues": [
+      {
+        "venue": "Three Wise Monkeys",
+        "url": "https://threewisemonkeyscolchester.com/events.ics?scope=future",
+        "filename": "colchester-three-wise-monkeys.json",
+        "events": 36,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 36,
+    "errors": [],
+    "duration_seconds": 3
+  },
+  {
     "timestamp": "2026-12-09T13:52:28.925Z",
     "hub": "Colchester",
     "venues": [
@@ -1136,21 +1152,5 @@
     "total_events": 14,
     "errors": [],
     "duration_seconds": 3
-  },
-  {
-    "timestamp": "2026-11-26T17:22:16.573Z",
-    "hub": "Bankside",
-    "venues": [
-      {
-        "venue": "LCCM",
-        "url": "https://www.eventbrite.co.uk/o/lccm-10749538705",
-        "filename": "bankside-lccm.json",
-        "events": 13,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 13,
-    "errors": [],
-    "duration_seconds": 4
   }
 ]
