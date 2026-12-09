@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-09T13:52:28.925Z",
+    "hub": "Colchester",
+    "venues": [
+      {
+        "venue": "Firstsite",
+        "url": "https://firstsite.uk/whats-on/",
+        "filename": "colchester-firstsite.json",
+        "events": 98,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 98,
+    "errors": [],
+    "duration_seconds": 13
+  },
+  {
     "timestamp": "2026-12-09T13:48:23.783Z",
     "hub": "Colchester",
     "venues": [
@@ -1134,22 +1150,6 @@
       }
     ],
     "total_events": 13,
-    "errors": [],
-    "duration_seconds": 4
-  },
-  {
-    "timestamp": "2026-11-26T17:22:10.945Z",
-    "hub": "Bankside",
-    "venues": [
-      {
-        "venue": "Kirkaldy's Testing Works",
-        "url": "https://www.eventbrite.co.uk/o/kirkaldys-testing-works-20141450080",
-        "filename": "bankside-kirkaldy-s-testing-works.json",
-        "events": 14,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 14,
     "errors": [],
     "duration_seconds": 4
   }
