@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-09T11:22:40.988Z",
+    "hub": "Colchester",
+    "venues": [
+      {
+        "venue": "Colchester Arts Centre",
+        "url": "https://colchesterartscentre.com/events/",
+        "filename": "colchester-colchester-arts-centre.json",
+        "events": 164,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 164,
+    "errors": [],
+    "duration_seconds": 4
+  },
+  {
     "timestamp": "2026-12-09T11:03:33.907Z",
     "hub": "Colchester",
     "venues": [
@@ -1345,21 +1361,5 @@
     "total_events": 284,
     "errors": [],
     "duration_seconds": 24
-  },
-  {
-    "timestamp": "2026-11-18T16:09:34.111Z",
-    "hub": "Bankside",
-    "venues": [
-      {
-        "venue": "Union Theatre",
-        "url": "https://uniontheatre.biz/whats-on/",
-        "filename": "bankside-union-theatre.json",
-        "events": 39,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 39,
-    "errors": [],
-    "duration_seconds": 7
   }
 ]
