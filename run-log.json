@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-09T13:35:51.391Z",
+    "hub": "Colchester",
+    "venues": [
+      {
+        "venue": "Natural History Museum",
+        "url": "https://colchester.cimuseums.org.uk/events/?venue=Natural+History+Museum",
+        "filename": "colchester-natural-history-museum.json",
+        "events": 11,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 11,
+    "errors": [],
+    "duration_seconds": 7
+  },
+  {
     "timestamp": "2026-12-09T13:35:42.348Z",
     "hub": "Colchester",
     "venues": [
@@ -1136,21 +1152,5 @@
     "total_events": 30,
     "errors": [],
     "duration_seconds": 4
-  },
-  {
-    "timestamp": "2026-11-26T16:43:50.682Z",
-    "hub": "Bankside",
-    "venues": [
-      {
-        "venue": "The Free Association",
-        "url": "https://www.thefreeassociation.co.uk/improv-comedy-shows/whats-on",
-        "filename": "bankside-the-free-association.json",
-        "events": 44,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 44,
-    "errors": [],
-    "duration_seconds": 31
   }
 ]
