@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-09T13:48:23.783Z",
+    "hub": "Colchester",
+    "venues": [
+      {
+        "venue": "Firstsite",
+        "url": "https://firstsite.uk/whats-on/",
+        "filename": "colchester-firstsite.json",
+        "events": 108,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 108,
+    "errors": [],
+    "duration_seconds": 12
+  },
+  {
     "timestamp": "2026-12-09T13:46:52.541Z",
     "hub": "Colchester",
     "venues": [
@@ -1136,21 +1152,5 @@
     "total_events": 14,
     "errors": [],
     "duration_seconds": 4
-  },
-  {
-    "timestamp": "2026-11-26T17:10:35.953Z",
-    "hub": "Bankside",
-    "venues": [
-      {
-        "venue": "The Golden Hinde",
-        "url": "https://www.goldenhinde.co.uk/whats-on",
-        "filename": "bankside-the-golden-hinde.json",
-        "events": 26,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 26,
-    "errors": [],
-    "duration_seconds": 5
   }
 ]
