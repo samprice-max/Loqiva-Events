@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-09T14:11:37.061Z",
+    "hub": "Colchester",
+    "venues": [
+      {
+        "venue": "The Minories",
+        "url": "https://www.theminories.org/whats-on",
+        "filename": "colchester-the-minories.json",
+        "events": 2,
+        "status": "low"
+      }
+    ],
+    "total_events": 2,
+    "errors": [],
+    "duration_seconds": 2
+  },
+  {
     "timestamp": "2026-12-09T14:05:42.017Z",
     "hub": "Colchester",
     "venues": [
@@ -1136,21 +1152,5 @@
     "total_events": 481,
     "errors": [],
     "duration_seconds": 32
-  },
-  {
-    "timestamp": "2026-11-26T17:27:38.226Z",
-    "hub": "Bankside",
-    "venues": [
-      {
-        "venue": "LCCM",
-        "url": "https://www.eventbrite.co.uk/o/lccm-10749538705",
-        "filename": "bankside-lccm.json",
-        "events": 13,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 13,
-    "errors": [],
-    "duration_seconds": 4
   }
 ]
