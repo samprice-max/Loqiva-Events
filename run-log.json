@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-09T13:32:41.886Z",
+    "hub": "Colchester",
+    "venues": [
+      {
+        "venue": "Colchester Castle",
+        "url": "https://colchester.cimuseums.org.uk/events/?venue=Colchester+Castle",
+        "filename": "colchester-colchester-castle.json",
+        "events": 18,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 18,
+    "errors": [],
+    "duration_seconds": 17
+  },
+  {
     "timestamp": "2026-12-09T13:28:22.124Z",
     "hub": "Colchester",
     "venues": [
@@ -1157,42 +1173,5 @@
     "total_events": 159,
     "errors": [],
     "duration_seconds": 1089
-  },
-  {
-    "timestamp": "2026-11-22T23:16:51.381Z",
-    "hub": "Colmore",
-    "venues": [
-      {
-        "venue": "Hotel du Vin Birmingham",
-        "url": "https://fp.sevenrooms.com/events/birminghamhotelduvinbistro",
-        "filename": "colmore-hotel-du-vin-birmingham.json",
-        "events": 15,
-        "status": "healthy"
-      },
-      {
-        "venue": "St Philip's Cathedral",
-        "url": "https://birminghamcathedral.com/whats-on/",
-        "filename": "colmore-st-philip-s-cathedral.json",
-        "events": 86,
-        "status": "healthy"
-      },
-      {
-        "venue": "F1 Arcade Birmingham",
-        "url": "https://birmingham.events.f1arcade.com/",
-        "filename": "colmore-f1-arcade-birmingham.json",
-        "events": 5,
-        "status": "healthy"
-      },
-      {
-        "venue": "Birmingham Town Hall",
-        "url": "https://bmusic.co.uk/whats-on",
-        "filename": "colmore-birmingham-town-hall.json",
-        "events": 106,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 212,
-    "errors": [],
-    "duration_seconds": 1009
   }
 ]
