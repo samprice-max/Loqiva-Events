@@ -105,6 +105,66 @@
     "category": 5
   },
   {
+    "id": 1543782223,
+    "title": "A Christmas Carol By Candlelight",
+    "description": "<p><b>Tickets &pound;10, under 16&apos;s &pound;5 </b></p><p><b>Doors 7pm, show 7.30pm </b></p><p><b>This show is for a seated audience </b></p><p>This is a fundraising event for Colchester Arts Centre</p><p>Colchester Arts Centre Director Anthony Roberts&rsquo; traditional rendition of the Dickens classic, with musical accompaniment by Jamie Cunliffe.</p><p>Hear this wonderful timeless tale in the beautiful surroundings of a Victorian church, with the only illumination provided by candlelight!</p><p>Guaranteed to get you in the Christmas spirit.</p>",
+    "address": "Colchester Arts Centre, Church Street, Colchester, CO1 1NF",
+    "longitude": 0.8941509683026647,
+    "latitude": 51.888808080604285,
+    "venue_name": "Colchester Arts Centre",
+    "image_url": "https://d2qtepfzmrxn9w.cloudfront.net/as-assets/variants/b4lpttkc3tewrk9ddzaus32b2k5o/a6206d8b8848d1f5f779dd436f25589e3a792fee204effd13dccee565e881abd",
+    "tickets_url": "https://colchesterartscentre.ticketsolve.com/shows/1173670579/events/428752067",
+    "url": "https://colchesterartscentre.ticketsolve.com/shows/1173670579/events/428752067",
+    "start_date": "2028-12-23 19:30:00",
+    "end_date": "2028-12-23 21:30:00",
+    "category": 5
+  },
+  {
+    "id": 4161504880,
+    "title": "A Christmas Carol By Candlelight",
+    "description": "<p><b>Tickets &pound;10, under 16&apos;s &pound;5 </b></p><p><b>Doors 6.30pm, show 7pm </b></p><p><b>This show is for a seated audience </b></p><p><b>This is a fundraising event for Colchester Arts Centre </b></p><p>Colchester Arts Centre Director Anthony Roberts&rsquo; traditional rendition of the Dickens classic, with musical accompaniment by Jamie Cunliffe.Hear this wonderful timeless tale in the beautiful surroundings of a Victorian church, with the only illumination provided by candlelight!</p><p>Guaranteed to get you in the Christmas spirit.</p>",
+    "address": "Colchester Arts Centre, Church Street, Colchester, CO1 1NF",
+    "longitude": 0.8941509683026647,
+    "latitude": 51.888808080604285,
+    "venue_name": "Colchester Arts Centre",
+    "image_url": "https://d2qtepfzmrxn9w.cloudfront.net/as-assets/variants/eoc986ejkpp248dkoxnn7neosl87/a6206d8b8848d1f5f779dd436f25589e3a792fee204effd13dccee565e881abd",
+    "tickets_url": "https://colchesterartscentre.ticketsolve.com/shows/1173670581/events/428752069",
+    "url": "https://colchesterartscentre.ticketsolve.com/shows/1173670581/events/428752069",
+    "start_date": "2028-12-24 19:30:00",
+    "end_date": "2028-12-24 21:30:00",
+    "category": 5
+  },
+  {
+    "id": 4252836381,
+    "title": "A Christmas Carol By Candlelight",
+    "description": "<p><b>Tickets &pound;10, under 16&apos;s &pound;5 </b></p><p><b>Doors 6.30pm, show 7pm </b></p><p><b>This show is for a seated audience </b></p><p><b>This is a fundraising event for Colchester Arts Centre </b></p><p>Colchester Arts Centre Director Anthony Roberts&rsquo; traditional rendition of the Dickens classic, with musical accompaniment by Jamie Cunliffe.Hear this wonderful timeless tale in the beautiful surroundings of a Victorian church, with the only illumination provided by candlelight!</p><p>Guaranteed to get you in the Christmas spirit.</p>",
+    "address": "Colchester Arts Centre, Church Street, Colchester, CO1 1NF",
+    "longitude": 0.8941509683026647,
+    "latitude": 51.888808080604285,
+    "venue_name": "Colchester Arts Centre",
+    "image_url": "https://d2qtepfzmrxn9w.cloudfront.net/as-assets/variants/zafseh84kwtza8uy1k638yk6xjk7/a6206d8b8848d1f5f779dd436f25589e3a792fee204effd13dccee565e881abd",
+    "tickets_url": "https://colchesterartscentre.ticketsolve.com/shows/1173670587/events/428752074",
+    "url": "https://colchesterartscentre.ticketsolve.com/shows/1173670587/events/428752074",
+    "start_date": "2027-12-23 19:30:00",
+    "end_date": "2027-12-23 21:30:00",
+    "category": 5
+  },
+  {
+    "id": 931906453,
+    "title": "A Christmas Carol By Candlelight",
+    "description": "<p><b>Tickets &pound;10, under 16&apos;s &pound;5 </b></p><p><b>Doors 6.30pm, show 7pm </b></p><p><b>This show is for a seated audience </b></p><p><b>This is a fundraising event for Colchester Arts Centre </b></p><p>Colchester Arts Centre Director Anthony Roberts&rsquo; traditional rendition of the Dickens classic, with musical accompaniment by Jamie Cunliffe.Hear this wonderful timeless tale in the beautiful surroundings of a Victorian church, with the only illumination provided by candlelight! Guaranteed to get you in the Christmas spirit.</p>",
+    "address": "Colchester Arts Centre, Church Street, Colchester, CO1 1NF",
+    "longitude": 0.8941509683026647,
+    "latitude": 51.888808080604285,
+    "venue_name": "Colchester Arts Centre",
+    "image_url": "https://d2qtepfzmrxn9w.cloudfront.net/as-assets/variants/gb960qg29x3tem3wtnyuv25ee6z4/a6206d8b8848d1f5f779dd436f25589e3a792fee204effd13dccee565e881abd",
+    "tickets_url": "https://colchesterartscentre.ticketsolve.com/shows/1173670589/events/428752084",
+    "url": "https://colchesterartscentre.ticketsolve.com/shows/1173670589/events/428752084",
+    "start_date": "2027-12-24 19:00:00",
+    "end_date": "2027-12-24 21:00:00",
+    "category": 5
+  },
+  {
     "id": 446669180,
     "title": "A Christmas Carol By Candlelight",
     "description": "<p><strong>SOLD OUT</strong></p><p><b>Tickets &pound;10, under 16&apos;s &pound;5</b></p><p><b>Doors 6.30pm, show 7pm</b></p><p><b>This show is for a seated audience</b></p><p><b>This is a fundraising event for Colchester Arts Centre</b></p><p>Colchester Arts Centre Director Anthony Roberts&rsquo; traditional rendition of the Dickens classic, with musical accompaniment by Jamie Cunliffe.Hear this wonderful timeless tale in the beautiful surroundings of a Victorian church, with the only illumination provided by candlelight!Guaranteed to get you in the Christmas spirit.</p>",
@@ -497,7 +557,7 @@
   {
     "id": 4228333251,
     "title": "Colchester Arts Centre's Christmas Daytime Disco with DJs Ben Howard & Sam Leppard",
-    "description": "<p><b>Tickets &pound;10</b></p><p><b>Doors 2pm, finishes 6pm </b></p><p><b>This event is for a standing audience</b></p><p><b>Featuring legendary Colchester DJs BEN HOWARD &amp; SAM LEPPARD!</b></p><p>Expect classic pop, disco, soul, indie, rave and dance anthems - all guaranteed to get you moving. With its singalong vibes and feel-good energy, the Daytime Disco brings a fresh twist to the venue&rsquo;s legendary club nights.</p><p>And yes, as &apos;tis the season etc, expect some Xmas favourites too.</p><p>Join us on the dancefloor from 2pm&ndash;6pm!</p>",
+    "description": "<p><strong>SOLD OUT</strong></p><p><b>Tickets &pound;10</b></p><p><b>Doors 2pm, finishes 6pm </b></p><p><b>This event is for a standing audience</b></p><p><b>Featuring legendary Colchester DJs BEN HOWARD &amp; SAM LEPPARD!</b></p><p>Expect classic pop, disco, soul, indie, rave and dance anthems - all guaranteed to get you moving. With its singalong vibes and feel-good energy, the Daytime Disco brings a fresh twist to the venue&rsquo;s legendary club nights.</p><p>And yes, as &apos;tis the season etc, expect some Xmas favourites too.</p><p>Join us on the dancefloor from 2pm&ndash;6pm!</p>",
     "address": "Colchester Arts Centre, Church Street, Colchester, CO1 1NF",
     "longitude": 0.8941509683026647,
     "latitude": 51.888808080604285,
@@ -507,6 +567,21 @@
     "url": "https://colchesterartscentre.ticketsolve.com/shows/1173669023/events/428741523",
     "start_date": "2026-12-12 14:00:00",
     "end_date": "2026-12-12 16:00:00",
+    "category": 12
+  },
+  {
+    "id": 2781744296,
+    "title": "Colchester Arts Centre's Daytime Disco with DJs Ben Howard & Sam Leppard",
+    "description": "<p><b>Tickets &pound;10 </b></p><p><b>Doors 2pm, finishes 6pm </b></p><p><b>This event is for a standing audience </b></p><p>Featuring legendary Colchester DJs BEN HOWARD &amp; SAM LEPPARD!</p><p>Expect classic pop, disco, soul, indie, rave and dance anthems - all guaranteed to get you moving. With its singalong vibes and feel-good energy, the Daytime Disco brings a fresh twist to the venue&rsquo;s legendary club nights.</p><p>Join us on the dancefloor from 2pm&ndash;6pm!</p>",
+    "address": "Colchester Arts Centre, Church Street, Colchester, CO1 1NF",
+    "longitude": 0.8941509683026647,
+    "latitude": 51.888808080604285,
+    "venue_name": "Colchester Arts Centre",
+    "image_url": "https://d2qtepfzmrxn9w.cloudfront.net/as-assets/variants/z0pxz6za83hg1g7kxqdwfkty8rmy/a6206d8b8848d1f5f779dd436f25589e3a792fee204effd13dccee565e881abd",
+    "tickets_url": "https://colchesterartscentre.ticketsolve.com/shows/1173670570/events/428752057",
+    "url": "https://colchesterartscentre.ticketsolve.com/shows/1173670570/events/428752057",
+    "start_date": "2027-03-06 14:00:00",
+    "end_date": "2027-03-06 16:00:00",
     "category": 12
   },
   {
@@ -540,9 +615,24 @@
     "category": 12
   },
   {
+    "id": 2073178621,
+    "title": "Darryl Carrington - Out Of The Box",
+    "description": "<p><b>Tickets &pound;12/&pound;10 concs/</b><b>&pound;35 family </b><b>(including at least one child) </b></p><p><b>Doors 11.30am, show 12pm</b></p><p><b>This show is for a seated audience</b></p><p>For family shows the bars are closed. You are welcome to bring in your own drinks and snacks.<b></b></p><p>Out of the Box is a multi-award-winning family show delighting audiences across the UK; an hour of joyful chaos, jaw-dropping skill, and irresistible fun.</p><p>Fresh from five-star success at the Edinburgh Fringe and being named Best Family Show at Brighton Fringe, Darryl J Carrington transforms everyday objects into extraordinary adventures. A toothbrush stars in a balancing act, a string sparks a heist, and a tea party lands on someone&rsquo;s head!</p><p>With over 20 years of circus and clowning experience, Darryl&rsquo;s silent comedy blends world-class juggling, inventive physical theatre, and heartwarming audience interaction. His humour transcends age and language, captivating children, parents, and grandparents alike.</p><p>★★★★★</p><p>&ldquo;Chaotic and hugely enjoyable&rdquo;</p><p>&mdash; London Theatre1</p><p>★★★★</p><p>&ldquo;What an utterly absorbing, charming and great fun show this is&hellip; his crowd control is sublime.&rdquo;</p><p>&mdash; The Scotsman</p>",
+    "address": "Colchester Arts Centre, Church Street, Colchester, CO1 1NF",
+    "longitude": 0.8941509683026647,
+    "latitude": 51.888808080604285,
+    "venue_name": "Colchester Arts Centre",
+    "image_url": "https://d2qtepfzmrxn9w.cloudfront.net/as-assets/variants/swswdxmc1ugkp0fzp4hbc491sosl/a6206d8b8848d1f5f779dd436f25589e3a792fee204effd13dccee565e881abd",
+    "tickets_url": "https://colchesterartscentre.ticketsolve.com/shows/1173670608/events/428752122",
+    "url": "https://colchesterartscentre.ticketsolve.com/shows/1173670608/events/428752122",
+    "start_date": "2027-04-03 12:00:00",
+    "end_date": "2027-04-03 14:00:00",
+    "category": 5
+  },
+  {
     "id": 2516359024,
     "title": "Emily Portman & Friends",
-    "description": "<p><b>Tickets &pound;18.50/&pound;17.50 concs</b></p><p><b>Doors 7.30pm, show 8pm</b></p><p><b>This gig is for a seated audience</b></p><p>Emily Portman &amp; Friends</p><p>Emily Portman is an award-winning singer and songwriter with a passion for traditional songs, hailed as &ldquo;one of the new British folk scene&rsquo;s most beguiling presences&rdquo; (Uncut). She has toured widely for over 15 years as a bandleader, with The Furrow Collective, the folk chart-topping Sea Song Sessions, and in a duo with Leveret&rsquo;s Rob Harbron. Emily was awarded a BBC Folk Award for Best Original Song and has released three critically acclaimed albums of original material that recast old ballads and fairytales into new shapes.</p><p>In 2027, Emily continues to perform songs from her critically acclaimed solo album, Dominion of Spells, released in May 2026, alongside selected material from across her acclaimed catalogue.</p><p>Dominion of Spells marks a bold new chapter in Emily&rsquo;s songwriting. Drawing on ballads and folktales, the album weaves lived experience with rich mythic imagery, charting a journey through dark woods at midlife in search of transformation and wonder. Shape-shifting selkies, fairy queens, foxes, and owl goddesses thread through contemporary story-songs exploring parenthood, home, burnout, grief, and the transformative power of creativity.</p><p>The new songs are brought vividly to life with a fresh live line-up featuring sought-after guitarist Louis Campbell and acclaimed cellist Lucy Revis (Before Breakfast). Together they create a richly layered yet understated sound world, with Emily&rsquo;s luminous vocals, banjo, and piano at the centre, woven through crystalline harmonies, lush strings, and interweaving electric and acoustic guitars.</p><p>Audiences can expect an intimate, spellbinding performance where traditional influences meet contemporary storytelling. This preview tour offers an early glimpse into Dominion of Spells, an evening of vivid, songs steeped in mythic imagination.</p><p>&ldquo;A really great listen&hellip; sonically full of interesting little details.&rdquo; &mdash; Mark Radcliffe, BBC Radio 2 Folk Show</p><p>&ldquo;Of all the singers and songwriters in British folk music, few have the ability to encapsulate what it means to be human in the way that Emily Portman does. Dominion of Spells is a real and vital piece of work, something to be cherished.&rdquo; &mdash; Klof Mag</p><p>&ldquo;Dominion of Spells showcases Emily Portman&rsquo;s beautiful take on traditional stories brought into the present day, giving them a powerful modern relevance.&rdquo;</p><p>&mdash; At The Barrier</p><p>&quot;Deeply emotional and absolutely authentic&quot;</p><p>&mdash;Liverpool Sound &amp; Vision.</p><p>&quot;Portman has a gift for melding modern times with traditional folk ideals...Portman has given food for thought as well as a terrific set of songs&quot;- Americana UK</p><p>&quot; the spell it casts is magical indeed&quot;</p><p>&mdash;Fatea</p><p>&quot;Emily&rsquo;s vocals are clear, beautifully controlled and emotionally precise. This is a complex, layered collection in which each</p><p>listen reveals new depths &ndash; magical yet grounded, a work of feminine exploration, resistance and growth. Though it draws on many traditions, the voice at its centre is unmistakably her, supported by musicianship that is atmospheric, apposite and quietly superb.&quot; FOLK LONDON</p><p>&quot;Portman&rsquo;s sure command of ancient folklore, spellcraft and balladry turns them into living forces and entities.&quot; SONGLINES</p>",
+    "description": "<p><b>Tickets &pound;18.50/&pound;17.50 concs</b></p><p><b>Doors 7.30pm, show 8pm</b></p><p><b>This gig is for a seated audience</b></p><p>Emily Portman &amp; Friends</p><p>Emily Portman is an award-winning singer and songwriter with a passion for traditional songs, hailed as &ldquo;one of the new British folk scene&rsquo;s most beguiling presences&rdquo; (Uncut). She has toured widely for over 15 years as a bandleader, with The Furrow Collective, the folk chart-topping Sea Song Sessions, and in a duo with Leveret&rsquo;s Rob Harbron. Emily was awarded a BBC Folk Award for Best Original Song and has released three critically acclaimed albums of original material that recast old ballads and fairytales into new shapes.</p><p>In 2027, Emily continues to perform songs from her critically acclaimed solo album, Dominion of Spells, released in May 2026, alongside selected material from across her acclaimed catalogue.</p><p>Dominion of Spells marks a bold new chapter in Emily&rsquo;s songwriting. Drawing on ballads and folktales, the album weaves lived experience with rich mythic imagery, charting a journey through dark woods at midlife in search of transformation and wonder. Shape-shifting selkies, fairy queens, foxes, and owl goddesses thread through contemporary story-songs exploring parenthood, home, burnout, grief, and the transformative power of creativity.</p><p>The new songs are brought vividly to life with a fresh live line-up featuring sought-after guitarist Adam Beattie and acclaimed cellist Lucy Revis (Before Breakfast). Together they create a richly layered yet understated sound world, with Emily&rsquo;s luminous vocals, banjo, and piano at the centre, woven through crystalline harmonies, lush strings, and interweaving electric and acoustic guitars.</p><p>Audiences can expect an intimate, spellbinding performance where traditional influences meet contemporary storytelling. This preview tour offers an early glimpse into Dominion of Spells, an evening of vivid, songs steeped in mythic imagination.</p><p>&ldquo;A really great listen&hellip; sonically full of interesting little details.&rdquo; &mdash; Mark Radcliffe, BBC Radio 2 Folk Show</p><p>&ldquo;Of all the singers and songwriters in British folk music, few have the ability to encapsulate what it means to be human in the way that Emily Portman does. Dominion of Spells is a real and vital piece of work, something to be cherished.&rdquo; &mdash; Klof Mag</p><p>&ldquo;Dominion of Spells showcases Emily Portman&rsquo;s beautiful take on traditional stories brought into the present day, giving them a powerful modern relevance.&rdquo;</p><p>&mdash; At The Barrier</p><p>&quot;Deeply emotional and absolutely authentic&quot;</p><p>&mdash;Liverpool Sound &amp; Vision.</p><p>&quot;Portman has a gift for melding modern times with traditional folk ideals...Portman has given food for thought as well as a terrific set of songs&quot;- Americana UK</p><p>&quot; the spell it casts is magical indeed&quot;</p><p>&mdash;Fatea</p><p>&quot;Emily&rsquo;s vocals are clear, beautifully controlled and emotionally precise. This is a complex, layered collection in which each</p><p>listen reveals new depths &ndash; magical yet grounded, a work of feminine exploration, resistance and growth. Though it draws on many traditions, the voice at its centre is unmistakably her, supported by musicianship that is atmospheric, apposite and quietly superb.&quot; FOLK LONDON</p><p>&quot;Portman&rsquo;s sure command of ancient folklore, spellcraft and balladry turns them into living forces and entities.&quot; SONGLINES</p>",
     "address": "Colchester Arts Centre, Church Street, Colchester, CO1 1NF",
     "longitude": 0.8941509683026647,
     "latitude": 51.888808080604285,
@@ -572,7 +662,7 @@
   {
     "id": 1604150322,
     "title": "Emmanuel Sonubi: Now What?",
-    "description": "<p><strong>SOLD OUT</strong></p><p><b>Tickets &pound;24.50</b></p><p><b>Doors 7pm, show 7.30pm</b></p><p><b>This show is for a seated audience</b></p><p><b>Age guidance 14 years +</b></p><p>Award-winning <b>Emmanuel Sonubi </b>(Live at the Apollo, QI, Mock the Week) returns with his most ambitious show yet. With two Edinburgh Festival Fringe nominations and a Melbourne International Comedy Festival nomination for outstanding show behind him, he&apos;s ready for the next chapter.</p><p>He&apos;s hit the goals; he&apos;s come through the right side of heart failure. So&hellip; now what?</p><p>His journey of personal reckoning is far from over as we also look at a world that in some cases seems to have lost the plot&hellip; <b>Now What?</b> starts with one man&apos;s search for his next move and widens into the bigger question of where we&apos;re all heading. Expect sharp storytelling, hard truths and big laughs</p><p>Funny, honest, and unexpectedly hopeful.</p><p>&ldquo;Big laughs, engaging tales, you&rsquo;re seduced by the easy authority of his storytelling&rdquo;</p><p>The Guardian</p><p>&ldquo;A natural, this stand-up is going to be big!&rdquo;</p><p>The Times ★★★★</p><p>&ldquo;This man has funny bones&rdquo;</p><p>Evening Standard ★★★★</p><p>Instagram: @emmanuelstandup</p>",
+    "description": "<p><b>Tickets &pound;24.50</b></p><p><b>Doors 7pm, show 7.30pm</b></p><p><b>This show is for a seated audience</b></p><p><b>Age guidance 14 years +</b></p><p>Award-winning <b>Emmanuel Sonubi </b>(Live at the Apollo, QI, Mock the Week) returns with his most ambitious show yet. With two Edinburgh Festival Fringe nominations and a Melbourne International Comedy Festival nomination for outstanding show behind him, he&apos;s ready for the next chapter.</p><p>He&apos;s hit the goals; he&apos;s come through the right side of heart failure. So&hellip; now what?</p><p>His journey of personal reckoning is far from over as we also look at a world that in some cases seems to have lost the plot&hellip; <b>Now What?</b> starts with one man&apos;s search for his next move and widens into the bigger question of where we&apos;re all heading. Expect sharp storytelling, hard truths and big laughs</p><p>Funny, honest, and unexpectedly hopeful.</p><p>&ldquo;Big laughs, engaging tales, you&rsquo;re seduced by the easy authority of his storytelling&rdquo;</p><p>The Guardian</p><p>&ldquo;A natural, this stand-up is going to be big!&rdquo;</p><p>The Times ★★★★</p><p>&ldquo;This man has funny bones&rdquo;</p><p>Evening Standard ★★★★</p><p>Instagram: @emmanuelstandup</p>",
     "address": "Colchester Arts Centre, Church Street, Colchester, CO1 1NF",
     "longitude": 0.8941509683026647,
     "latitude": 51.888808080604285,
@@ -827,7 +917,7 @@
   {
     "id": 668045234,
     "title": "Family Christmas Show! Theatre of Widdershins - The Elves and The Shoemaker",
-    "description": "<p><b>Tickets &pound;6.95 / &pound;25 family </b><b>(including at least one child) </b></p><p>Children under 3 years are free but require a ticket when booking</p><p><b>Morning </b><b>Doors </b><b>10.30am, show 11am </b></p><p><b>Afternoon </b><b>Doors </b><b>1.30pm, show 2pm</b></p><p><b>This show is for a seated audience</b></p><p><b>Age Guidance most suitable for ages 4 upwards</b></p><p><b>Please note: </b><b>For family shows the bars are closed and you are welcome to bring your own drinks and snacks. </b></p><p>Elvis Schumacher, cobbler and craftsman, has worked all his life creating the most beautiful footwear. But now he&rsquo;s hit hard times&hellip;. Everyone&rsquo;s buying boring shoes from the evil businessman, Bunyan Sole-less. Time is running out for Elvis. With one piece of leather left and Bunyan&rsquo;s factory growing, can anyone help him?</p><p>Inspired by the exquisite Ladybird Book, which all parents will remember, Theatre of Widdershins brings you another Classic fable using magical puppets, intricate design, original music and the simplest of dialogue.</p>",
+    "description": "<p><strong>SOLD OUT</strong></p><p><b>Tickets &pound;6.95 / &pound;25 family </b><b>(including at least one child) </b></p><p>Children under 3 years are free but require a ticket when booking</p><p><b>Morning </b><b>Doors </b><b>10.30am, show 11am </b></p><p><b>Afternoon </b><b>Doors </b><b>1.30pm, show 2pm</b></p><p><b>This show is for a seated audience</b></p><p><b>Age Guidance most suitable for ages 4 upwards</b></p><p><b>Please note: </b><b>For family shows the bars are closed and you are welcome to bring your own drinks and snacks. </b></p><p>Elvis Schumacher, cobbler and craftsman, has worked all his life creating the most beautiful footwear. But now he&rsquo;s hit hard times&hellip;. Everyone&rsquo;s buying boring shoes from the evil businessman, Bunyan Sole-less. Time is running out for Elvis. With one piece of leather left and Bunyan&rsquo;s factory growing, can anyone help him?</p><p>Inspired by the exquisite Ladybird Book, which all parents will remember, Theatre of Widdershins brings you another Classic fable using magical puppets, intricate design, original music and the simplest of dialogue.</p>",
     "address": "Colchester Arts Centre, Church Street, Colchester, CO1 1NF",
     "longitude": 0.8941509683026647,
     "latitude": 51.888808080604285,
@@ -1080,21 +1170,6 @@
     "category": 12
   },
   {
-    "id": 966366297,
-    "title": "I Hear Voices Theatre Company presents… A Ghost Story for Christmas – \"The Wrong Doctor\"",
-    "description": "<p><b>Tickets &pound;10/&pound;8 concs</b></p><p><b>Doors 7.30pm, show 8pm</b></p><p><b>This show is for a seated audience</b></p><p>I Hear Voices Theatre Company return for their now traditional (and extremely silly) evening of unquiet nonsense in a tale of mystery inspired (in part) by M.R. James and other writers of the incredible&hellip;</p><p>Medievalist, antiquary and genial fear monger, Montague Roads Jim, is poised to exhume another Ghost Story for Christmas, but wait - the cosy familiarity of his Cambridge festive ritual is about to be rudely shattered by the unexpected arrival of two guest Story Tellers; in the form of a pair of spaced out and temporally dislodged Punk Poets, from Wivenhoe&hellip;</p><p>What links a hellish hotel room in Denmark, a Royal Institution Lecture gone horrible wrong and a Viennese scientist with the naughtiest legs in Temporal Physics?</p><p>Can Mervin Mule prevent two iterations of Brian Cox explosively cancelling each other out?</p><p>Will Milly Bunt finally discover the super position of Kitty Schr&ouml;dinger?</p><p>Could Don Fletcher Park actually save the day with a filthy limerick and a cup of sugar, or will he just turn out to be the Wrong Doctor...</p><p>The answers to these, and other questions you didn&rsquo;t know you needed an answer to, will be resolved in this singularly bonkers festive crossover between I Hear Voices Theatre Company&rsquo;s two popular series. So pour yourselves a glass of sherry and settle back to enjoy a brand new &ldquo;timey-wimey, spacey-wacey&rdquo; tale of satanic shenanigans, missing scientists, and recursive chronologies, with the usual extra helping of festive cobblers, plus Donny and Mervin thrown in for good measure!</p><p>Written and Directed by Darren Gooding</p><p>Performed by Damien Bell, Darren Gooding, Dave Hughes &amp; Sarah Ellen Young</p><p>Music by Darren Tansley and Tina Gooding</p><p>Sound Recording and Editing by Stuart Armitage</p>",
-    "address": "Colchester Arts Centre, Church Street, Colchester, CO1 1NF",
-    "longitude": 0.8941509683026647,
-    "latitude": 51.888808080604285,
-    "venue_name": "Colchester Arts Centre",
-    "image_url": "https://d2qtepfzmrxn9w.cloudfront.net/as-assets/variants/ebjrw4osac0l7dniiuegtmp529wg/a6206d8b8848d1f5f779dd436f25589e3a792fee204effd13dccee565e881abd",
-    "tickets_url": "https://colchesterartscentre.ticketsolve.com/shows/1173668267/events/428733803",
-    "url": "https://colchesterartscentre.ticketsolve.com/shows/1173668267/events/428733803",
-    "start_date": "2026-12-10 20:00:00",
-    "end_date": "2026-12-10 22:00:00",
-    "category": 19
-  },
-  {
     "id": 1049617884,
     "title": "Iago Banet: Nothing Short of Phenomenal",
     "description": "<p><b>Tickets &pound;18</b></p><p><b>Doors 7.30pm, show 8pm</b></p><p><b>This show is for a seated audience</b></p><p>Described as &lsquo;a master of the guitar&rsquo; by Sean Rafferty, BBC Radio 3 In Tune; as &apos;nothing short of</p><p>phenomenal&apos; in a recent review, and as a &lsquo;highly recommended artist&rsquo; by Celtic Connections, Iago Banet</p><p>creates stories without words, enthralling audiences as he does so.</p><p>After starting his career in Galicia, he moved to London in 2014, where he played in various bands before</p><p>focussing on his solo career.</p><p>Influenced by figures such as Merle Travis, Chet Atkins and Tommy Emmanuel, he has released three</p><p>solo albums, including &ldquo;A Sunset Wine&rdquo; (2019), &ldquo;Iago Banet&rdquo; (2022) and &ldquo;TRES&rdquo; (2023), and has</p><p>carried out several highly successful tours throughout the UK; which have included multiple sell-out</p><p>shows and a fantastic reception from audiences.</p><p>Banet has built a reputation as a solo artist in what is known as &lsquo;fingerstyle&apos;; showcasing new levels of</p><p>skill and complexity, and receiving outstanding reviews as he does so. He has appeared on BBC Radio 3 In</p><p>Tune twice and has featured on BBC Radio 2&apos;s The Blues Show with Cerys Matthews. His versatility and</p><p>immense talent is reflected in his fusing of styles, including fingerstyle, gypsy jazz, blues, rock, country,</p><p>dixieland swing, Tex-Mex, pop and folk; and he has performed at renowned festivals and collaborated</p><p>with multiple artists.</p><p>He is a &quot;one man band&quot; on acoustic guitar not to be missed.</p><p>&lsquo;Fabulous&rsquo;, Katie Derham, BBC Radio 3</p><p>&lsquo;Highly recommended artist&rsquo;, DKOS, Celtic Connections</p><p>✭✭✭✭</p><p>&lsquo;Nothing short of phenomenal&rsquo;, R&apos;n&apos;R Magazine</p><p>&lsquo;A lot of magic with just a guitar&rsquo;, Conciertos de Radio 3, RTVE</p>",
@@ -1138,6 +1213,21 @@
     "start_date": "2027-01-10 19:30:00",
     "end_date": "2027-01-10 21:30:00",
     "category": 12
+  },
+  {
+    "id": 3286172704,
+    "title": "Jacob Hawley",
+    "description": "<p><b>Tickets &pound;20.50</b></p><p><b>Doors 7.30pm, show 8pm</b></p><p><b>This show is for a seated audience</b></p><p><b>Age guidance 16 years +</b></p><p>The Screen Rot Podcast&rsquo;s Jacob Hawley presents a bold new hour of blistering stand-up, questionable opinions, and stories that most people would need waterboarding to admit to. As seen on The Have A Word podcast, most of the other podcasts, Talksport, Sky, ITV, The BBC, and OnlyFans.</p>",
+    "address": "Colchester Arts Centre, Church Street, Colchester, CO1 1NF",
+    "longitude": 0.8941509683026647,
+    "latitude": 51.888808080604285,
+    "venue_name": "Colchester Arts Centre",
+    "image_url": "https://d2qtepfzmrxn9w.cloudfront.net/as-assets/variants/jlu1n7tkdtqfe6lvk7fxckzhtouh/a6206d8b8848d1f5f779dd436f25589e3a792fee204effd13dccee565e881abd",
+    "tickets_url": "https://colchesterartscentre.ticketsolve.com/shows/1173670480/events/428751485",
+    "url": "https://colchesterartscentre.ticketsolve.com/shows/1173670480/events/428751485",
+    "start_date": "2027-04-27 20:00:00",
+    "end_date": "2027-04-27 22:00:00",
+    "category": 3
   },
   {
     "id": 1705442288,
@@ -1258,6 +1348,21 @@
     "start_date": "2027-05-02 19:30:00",
     "end_date": "2027-05-02 21:30:00",
     "category": 3
+  },
+  {
+    "id": 2971244468,
+    "title": "Keep Colchester Cool presents: Oi Mate + Radd Pitt + Jake Martin + Eulogy",
+    "description": "<p><strong>SOLD OUT</strong></p><p><b>Tickets &pound;8/&pound;7 concs</b></p><p><b>Doors 7.30pm, show 8pm</b></p><p><b>This show is for a standing audience </b></p><p>KEEP COLCHESTER COOL PRESENTS</p><p>Oi MATE</p><p>Wonk punk curators of throwaway British culture since the middle of last week. Colchester,UK</p><p>RAD PITT</p><p>Local hardcore heroes.</p><p>JAKE MARTIN</p><p>Acoustic folk / indie / punk solo singer / songwriter.</p><p>EULOGY</p>",
+    "address": "Colchester Arts Centre, Church Street, Colchester, CO1 1NF",
+    "longitude": 0.8941509683026647,
+    "latitude": 51.888808080604285,
+    "venue_name": "Colchester Arts Centre",
+    "image_url": null,
+    "tickets_url": "https://colchesterartscentre.ticketsolve.com/shows/1173670605/events/428752117",
+    "url": "https://colchesterartscentre.ticketsolve.com/shows/1173670605/events/428752117",
+    "start_date": "2027-03-27 20:00:00",
+    "end_date": "2027-03-27 22:00:00",
+    "category": 12
   },
   {
     "id": 3402883412,
@@ -2282,7 +2387,7 @@
   {
     "id": 3013146506,
     "title": "Tommaso Starace",
-    "description": "<p><b>Tickets &pound;17.50/&pound;16.50 concs</b></p><p><b>Doors 7pm, show 7.30pm</b></p><p><b>This show is for a seated audience</b></p><p>Tommaso Starace&rsquo;s Organ Trio has just released their new album, Live At The Beaver Inn (Dodicilune), earning glowing reviews for its energy, musicianship, and onstage chemistry.</p><p>This evening, the Trio will have a Colchester launch for this CD which celebrates the music of two architects of the hard bop idiom: Horace Silver and Benny Golson. Both leaders of their own groups, Silver and Golson first made their names with Art Blakey&rsquo;s Jazz Messengers in the mid-1950s. Silver co-founded the Messengers with Blakey, while Golson served as the group&rsquo;s musical director.</p><p>Tonight, the Trio will perform some of the most memorable compositions by these two jazz icons.</p>",
+    "description": "<p><b>Tickets &pound;17.50/&pound;16.50 concs</b></p><p><b>Doors 7pm, show 7.30pm</b></p><p><b>This show is for a seated audience</b></p><p>Tommaso will be joined by: James Buckham on Hammond Organ and</p><p>Eric Ford on drums.</p>",
     "address": "Colchester Arts Centre, Church Street, Colchester, CO1 1NF",
     "longitude": 0.8941509683026647,
     "latitude": 51.888808080604285,
@@ -2428,21 +2533,6 @@
     "start_date": "2027-02-14 19:30:00",
     "end_date": "2027-02-14 21:30:00",
     "category": 12
-  },
-  {
-    "id": 2662921650,
-    "title": "Wonderful Wednesdays - John Osborne: Step Into Christmas",
-    "description": "<p><b>Tickets Pay what you can afford </b></p><p><b>Doors 7.30pm, show 8pm </b></p><p><b>This show is for a seated audience</b></p><p>From Slade and The Pogues to Ukrainian hymns, village brass bands and a live</p><p>orchestra playing the soundtrack to Home Alone, this is a show all about</p><p>Christmas music.</p><p>The perfect show for nights out in December, step into the</p><p>magic of the season with theatre-maker and Radio 4 regular John Osborne.</p><p>Bring</p><p>your family, work colleagues and friends to embrace the magic of Christmas.</p><p>From</p><p>the creator of hit theatre show John Peel&rsquo;s Shed and the 2025 Christmas show There</p><p>Will Be Tinsel.</p>",
-    "address": "Colchester Arts Centre, Church Street, Colchester, CO1 1NF",
-    "longitude": 0.8941509683026647,
-    "latitude": 51.888808080604285,
-    "venue_name": "Colchester Arts Centre",
-    "image_url": "https://d2qtepfzmrxn9w.cloudfront.net/as-assets/variants/sj6bf87omcbck78u5cwq5gspxmzb/a6206d8b8848d1f5f779dd436f25589e3a792fee204effd13dccee565e881abd",
-    "tickets_url": "https://colchesterartscentre.ticketsolve.com/shows/1173669062/events/428741588",
-    "url": "https://colchesterartscentre.ticketsolve.com/shows/1173669062/events/428741588",
-    "start_date": "2026-12-09 20:00:00",
-    "end_date": "2026-12-09 22:00:00",
-    "category": 19
   },
   {
     "id": 3211946722,
