@@ -1,5 +1,93 @@
 [
   {
+    "timestamp": "2026-12-11T17:21:46.826Z",
+    "hub": "Colchester",
+    "venues": [
+      {
+        "venue": "Charter Hall",
+        "url": "https://colchester-events.co.uk/whats-on/?venue_filter=Charter+Hall",
+        "filename": "colchester-charter-hall.json",
+        "events": 93,
+        "status": "healthy"
+      },
+      {
+        "venue": "Castle Park",
+        "url": "https://colchester-events.co.uk/whats-on/?venue_filter=Castle+Park",
+        "filename": "colchester-castle-park.json",
+        "events": 6,
+        "status": "healthy"
+      },
+      {
+        "venue": "Colchester Town Hall",
+        "url": "https://colchester-events.co.uk/whats-on/?venue_filter=Town+Hall",
+        "filename": "colchester-colchester-town-hall.json",
+        "events": 19,
+        "status": "healthy"
+      },
+      {
+        "venue": "Colchester Arts Centre",
+        "url": "https://colchesterartscentre.com/events/",
+        "filename": "colchester-colchester-arts-centre.json",
+        "events": 170,
+        "status": "healthy"
+      },
+      {
+        "venue": "Colchester Castle",
+        "url": "https://colchester.cimuseums.org.uk/events/?venue=Colchester+Castle",
+        "filename": "colchester-colchester-castle.json",
+        "events": 17,
+        "status": "healthy"
+      },
+      {
+        "venue": "Natural History Museum",
+        "url": "https://colchester.cimuseums.org.uk/events/?venue=Natural+History+Museum",
+        "filename": "colchester-natural-history-museum.json",
+        "events": 10,
+        "status": "healthy"
+      },
+      {
+        "venue": "Firstsite",
+        "url": "https://firstsite.uk/whats-on/",
+        "filename": "colchester-firstsite.json",
+        "events": 98,
+        "status": "healthy"
+      },
+      {
+        "venue": "Three Wise Monkeys",
+        "url": "https://threewisemonkeyscolchester.com/events.ics?scope=future",
+        "filename": "colchester-three-wise-monkeys.json",
+        "events": 37,
+        "status": "healthy"
+      },
+      {
+        "venue": "The Minories",
+        "url": "https://www.theminories.org/whats-on",
+        "filename": "colchester-the-minories.json",
+        "events": 2,
+        "status": "low"
+      },
+      {
+        "venue": "Headgate Theatre",
+        "url": "https://headgatetheatre.co.uk/whats-on/",
+        "filename": "colchester-headgate-theatre.json",
+        "events": 24,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 476,
+    "errors": [
+      {
+        "url": "https://www.mercurytheatre.co.uk/events/?genre=&instance_dates=&venue=",
+        "error": "Unexpected error occurred while trying to scrape URL. Status code: 410"
+      },
+      {
+        "url": "https://dragonflylounge.co.uk/events",
+        "error": "Unexpected error occurred while trying to scrape URL. Status code: 410"
+      }
+    ],
+    "duration_seconds": 131
+  },
+  {
     "timestamp": "2026-12-11T17:07:17.272Z",
     "hub": "Colchester",
     "venues": [
@@ -1040,54 +1128,5 @@
     "total_events": 729,
     "errors": [],
     "duration_seconds": 125
-  },
-  {
-    "timestamp": "2026-11-29T23:01:19.229Z",
-    "hub": "Harborne",
-    "venues": [
-      {
-        "venue": "St John's Church Harborne",
-        "url": "https://stjohns.churchsuite.com/embed/calendar/json",
-        "filename": "harborne-stjohns-churchsuite-com.json",
-        "events": 181,
-        "status": "healthy"
-      },
-      {
-        "venue": "White Horse Harborne",
-        "url": "http://www.whitehorseharborne.com/Live-Music.html",
-        "filename": "harborne-whitehorseharborne-com.json",
-        "events": 2,
-        "status": "low"
-      },
-      {
-        "venue": "Harborne Pool & Fitness Centre",
-        "url": "https://www.placesleisure.org/centres/harborne-pool-and-fitness-centre/",
-        "filename": "harborne-placesleisure-org.json",
-        "events": 38,
-        "status": "healthy"
-      },
-      {
-        "venue": "Harborne Golf Club",
-        "url": "https://www.harbornegolfclub.org.uk/opens",
-        "filename": "harborne-harbornegolfclub-org-uk.json",
-        "events": 11,
-        "status": "healthy"
-      },
-      {
-        "venue": "Barefoot Yoga Harborne",
-        "url": "https://momence.com/u/barefoot-birmingham-LwZpQe",
-        "filename": "harborne-momence-com.json",
-        "events": 144,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 376,
-    "errors": [
-      {
-        "url": "https://www.craftunionpubs.com/harborne-stores-birmingham/sport",
-        "error": "JSON parse failed: Unexpected token 'R', \"Redirecting...\n\" is not valid JSON"
-      }
-    ],
-    "duration_seconds": 76
   }
 ]
