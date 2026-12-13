@@ -1,5 +1,42 @@
 [
   {
+    "timestamp": "2026-12-13T23:00:31.286Z",
+    "hub": "Stirling",
+    "venues": [
+      {
+        "venue": "The Albert Halls",
+        "url": "https://stirlingevents.org/whats-on/venue/albert-halls/",
+        "filename": "stirling-the-albert-halls.json",
+        "events": 32,
+        "status": "healthy"
+      },
+      {
+        "venue": "Tolbooth",
+        "url": "https://stirlingevents.org/whats-on/venue/tolbooth/",
+        "filename": "stirling-tolbooth.json",
+        "events": 41,
+        "status": "healthy"
+      },
+      {
+        "venue": "Macrobert Arts Centre",
+        "url": "https://www.macrobertartscentre.org/whats-on/",
+        "filename": "stirling-macrobert-arts-centre.json",
+        "events": 117,
+        "status": "healthy"
+      },
+      {
+        "venue": "Fubar",
+        "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/",
+        "filename": "stirling-fubar.json",
+        "events": 14,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 204,
+    "errors": [],
+    "duration_seconds": 28
+  },
+  {
     "timestamp": "2026-12-13T23:00:27.556Z",
     "hub": "Harborne",
     "venues": [
@@ -1041,21 +1078,5 @@
     "total_events": 297,
     "errors": [],
     "duration_seconds": 17
-  },
-  {
-    "timestamp": "2026-12-03T15:08:51.347Z",
-    "hub": "Bankside",
-    "venues": [
-      {
-        "venue": "Menier Chocolate Factory",
-        "url": "https://www.menierchocolatefactory.com/whats-on/",
-        "filename": "bankside-menier-chocolate-factory.json",
-        "events": 90,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 90,
-    "errors": [],
-    "duration_seconds": 6
   }
 ]
