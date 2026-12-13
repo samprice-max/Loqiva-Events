@@ -1,80 +1,5 @@
 [
   {
-    "id": 3867166295,
-    "title": "RED CARD Wednesday",
-    "description": "<p>Biggest Student Night</p>",
-    "address": "6 Maxwell Place, Stirling, FK8 1JU",
-    "longitude": -3.93755,
-    "latitude": 56.120125,
-    "venue_name": "Fubar",
-    "image_url": "https://d31fr2pwly4c4s.cloudfront.net/1/c/a/2478786_13246849_RED-CARD-Wednesday.jpg",
-    "tickets_url": "https://www.skiddle.com/whats-on/Stirling/Fubar/RED-CARD-Wednesday/43230786/",
-    "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/RED-CARD-Wednesday/43230786/",
-    "start_date": "2026-12-09 22:00:00",
-    "end_date": "2026-12-10 02:00:00",
-    "category": 16
-  },
-  {
-    "id": 3565813845,
-    "title": "I Am A Raver presents Nanna Makina",
-    "description": "<p>Following sold out shows in Glasgow, Clydebank & Paisley - Nanna Makina is headlining the legendary Fubar Stirling + DJ Rankin, DJ Zitkus & Merki</p>",
-    "address": "6 Maxwell Place, Stirling, FK8 1JU",
-    "longitude": -3.93755,
-    "latitude": 56.120125,
-    "venue_name": "Fubar",
-    "image_url": "https://d31fr2pwly4c4s.cloudfront.net/3/f/0/2453400_b3b3c87e_i-am-a-raver-presents-nanna-makina.jpg",
-    "tickets_url": "https://www.skiddle.com/whats-on/Stirling/Fubar/I-Am-A-Raver-presents-Nanna-Makina/43050956/",
-    "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/I-Am-A-Raver-presents-Nanna-Makina/43050956/",
-    "start_date": "2026-12-11 22:00:00",
-    "end_date": "2026-12-12 03:00:00",
-    "category": 16
-  },
-  {
-    "id": 2364959481,
-    "title": "SHOWTIME Friday",
-    "description": "<p>Live music + DJ till late</p>",
-    "address": "6 Maxwell Place, Stirling, FK8 1JU",
-    "longitude": -3.93755,
-    "latitude": 56.120125,
-    "venue_name": "Fubar",
-    "image_url": "https://d31fr2pwly4c4s.cloudfront.net/b/2/c/2478788_70234182_SHOWTIME-Friday.jpg",
-    "tickets_url": "https://www.skiddle.com/whats-on/Stirling/Fubar/SHOWTIME-Friday/43230788/",
-    "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/SHOWTIME-Friday/43230788/",
-    "start_date": "2026-12-11 10:00:00",
-    "end_date": "2026-12-12 04:00:00",
-    "category": 16
-  },
-  {
-    "id": 404892301,
-    "title": "Martin Kemp: Back To The 80s Christmas Party!",
-    "description": "<p>Martin Kemp returns to Fubar for the ultimate Back to the 80s Christmas Party! Huge anthems, festive vibes and a £100 best dressed prize!</p>",
-    "address": "6 Maxwell Place, Stirling, FK8 1JU",
-    "longitude": -3.93755,
-    "latitude": 56.120125,
-    "venue_name": "Fubar",
-    "image_url": "https://d31fr2pwly4c4s.cloudfront.net/4/9/4/2361631_0f847cc4_martin-kemp-back-to-the-80s-christmas-party-.jpg",
-    "tickets_url": "https://www.skiddle.com/whats-on/Stirling/Fubar/Martin-Kemp-Back-To-The-80s-Christmas-Party/42840002/",
-    "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/Martin-Kemp-Back-To-The-80s-Christmas-Party/42840002/",
-    "start_date": "2026-12-12 15:00:00",
-    "end_date": "2026-12-12 21:00:00",
-    "category": 16
-  },
-  {
-    "id": 375499936,
-    "title": "Fubar Saturdays",
-    "description": "<p>Fubar Saturdays - because where else? it's what you do!</p>",
-    "address": "6 Maxwell Place, Stirling, FK8 1JU",
-    "longitude": -3.93755,
-    "latitude": 56.120125,
-    "venue_name": "Fubar",
-    "image_url": "https://d31fr2pwly4c4s.cloudfront.net/c/e/7/2478790_57190430_Fubar-Saturdays.jpg",
-    "tickets_url": "https://www.skiddle.com/whats-on/Stirling/Fubar/Fubar-Saturdays/43230790/",
-    "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/Fubar-Saturdays/43230790/",
-    "start_date": "2026-12-12 22:00:00",
-    "end_date": "2026-12-13 04:00:00",
-    "category": 16
-  },
-  {
     "id": 1904102843,
     "title": "RED CARD Wednesday",
     "description": "<p>Biggest Student Night</p>",
@@ -135,6 +60,21 @@
     "category": 16
   },
   {
+    "id": 3688706564,
+    "title": "Fubar Tuesday",
+    "description": "<p>With Christmas round the corner- We're giving you an extra night out!</p>",
+    "address": "6 Maxwell Place, Stirling, FK8 1JU",
+    "longitude": -3.93755,
+    "latitude": 56.120125,
+    "venue_name": "Fubar",
+    "image_url": "https://d1plawd8huk6hh.cloudfront.net/assets/default400.png",
+    "tickets_url": "https://www.skiddle.com/whats-on/Stirling/Fubar/Fubar-Tuesday/43276861/",
+    "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/Fubar-Tuesday/43276861/",
+    "start_date": "2026-12-22 22:00:00",
+    "end_date": "2026-12-23 03:00:00",
+    "category": 16
+  },
+  {
     "id": 1466967448,
     "title": "RED CARD Wednesday",
     "description": "<p>Biggest Student Night</p>",
@@ -177,6 +117,21 @@
     "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/The-Big-Boxing-Day-Reunion---Fubar-Stirling/43207260/",
     "start_date": "2026-12-26 22:00:00",
     "end_date": "2026-12-27 04:00:00",
+    "category": 16
+  },
+  {
+    "id": 4276543101,
+    "title": "Fubar Sunday",
+    "description": "<p>Had enough leftovers? We're offering another night out, just because its Christmas!</p>",
+    "address": "6 Maxwell Place, Stirling, FK8 1JU",
+    "longitude": -3.93755,
+    "latitude": 56.120125,
+    "venue_name": "Fubar",
+    "image_url": "https://d1plawd8huk6hh.cloudfront.net/assets/default400.png",
+    "tickets_url": "https://www.skiddle.com/whats-on/Stirling/Fubar/Fubar-Sunday/43276874/",
+    "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/Fubar-Sunday/43276874/",
+    "start_date": "2026-12-27 22:00:00",
+    "end_date": "2026-12-28 03:00:00",
     "category": 16
   },
   {
@@ -238,5 +193,20 @@
     "start_date": "2027-04-10 19:00:00",
     "end_date": "2027-04-10 21:00:00",
     "category": 12
+  },
+  {
+    "id": 375808917,
+    "title": "The Gerry Cinna-Man Experience",
+    "description": "<p>On Friday 18th June 2027, we welcome The Gerry Cinna-Man Experience to Fubar, Stirling.</p>",
+    "address": "6 Maxwell Place, Stirling, FK8 1JU",
+    "longitude": -3.93755,
+    "latitude": 56.120125,
+    "venue_name": "Fubar",
+    "image_url": "https://d31fr2pwly4c4s.cloudfront.net/b/3/3/2489082_068e975c_the-gerry-cinna-man-experience.jpg",
+    "tickets_url": "https://www.skiddle.com/whats-on/Stirling/Fubar/The-Gerry-Cinna-Man-Experience/43276627/",
+    "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/The-Gerry-Cinna-Man-Experience/43276627/",
+    "start_date": "2027-06-18 22:00:00",
+    "end_date": "2027-06-19 03:00:00",
+    "category": 16
   }
 ]
