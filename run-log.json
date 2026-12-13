@@ -1,5 +1,75 @@
 [
   {
+    "timestamp": "2026-12-13T23:01:37.090Z",
+    "hub": "Royal Tunbridge Wells",
+    "venues": [
+      {
+        "venue": "Aura Night Club",
+        "url": "https://www.skiddle.com/whats-on/Tunbridge-Wells/",
+        "filename": "royal-tunbridge-wells-skiddle-com.json",
+        "events": 31,
+        "status": "healthy"
+      },
+      {
+        "venue": "Spa Valley Railway",
+        "url": "https://spavalleyrailway.co.uk/wp-json/spavalley-api/v1/events",
+        "filename": "royal-tunbridge-wells-spavalleyrailway-co-uk.json",
+        "events": 299,
+        "status": "healthy"
+      },
+      {
+        "venue": "The Forum",
+        "url": "https://www.twforum.co.uk/listings",
+        "filename": "royal-tunbridge-wells-twforum-co-uk.json",
+        "events": 84,
+        "status": "healthy"
+      },
+      {
+        "venue": "King Charles the Martyr",
+        "url": "https://www.kcmtw.org/events-calander/",
+        "filename": "royal-tunbridge-wells-kcmtw-org.json",
+        "events": 1,
+        "status": "low"
+      },
+      {
+        "venue": "https://www.70-72thepantiles.co.uk/upcoming-events/",
+        "url": "https://www.70-72thepantiles.co.uk/upcoming-events/",
+        "filename": "royal-tunbridge-wells-70-72thepantiles-co-uk.json",
+        "events": 37,
+        "status": "healthy"
+      },
+      {
+        "venue": "The Royal Wells Hotel",
+        "url": "https://royalwells.co.uk/upcoming-events/",
+        "filename": "royal-tunbridge-wells-royalwells-co-uk.json",
+        "events": 2,
+        "status": "low"
+      },
+      {
+        "venue": "Hotel du Vin Tunbridge Wells",
+        "url": "https://fp.sevenrooms.com/events/tunbridgewellshotelduvinbistro",
+        "filename": "royal-tunbridge-wells-hotel-du-vin-tunbridge-wells.json",
+        "events": 1,
+        "status": "low"
+      },
+      {
+        "venue": "The Amelia Scott",
+        "url": "https://theamelia.co.uk/events/",
+        "filename": "royal-tunbridge-wells-theamelia-co-uk.json",
+        "events": 218,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 673,
+    "errors": [
+      {
+        "url": "https://thepantiles.com/events/",
+        "error": "FooEvents feed returned 401"
+      }
+    ],
+    "duration_seconds": 94
+  },
+  {
     "timestamp": "2026-12-13T23:00:37.828Z",
     "hub": "Inverness",
     "venues": [
@@ -1125,21 +1195,5 @@
     "total_events": 0,
     "errors": [],
     "duration_seconds": 6
-  },
-  {
-    "timestamp": "2026-12-03T16:43:37.026Z",
-    "hub": "Bankside",
-    "venues": [
-      {
-        "venue": "Shakespeare's Globe",
-        "url": "https://www.shakespearesglobe.com/whats-on/",
-        "filename": "bankside-shakespeare-s-globe.json",
-        "events": 255,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 255,
-    "errors": [],
-    "duration_seconds": 8
   }
 ]
