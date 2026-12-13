@@ -1,5 +1,84 @@
 [
   {
+    "timestamp": "2026-12-13T23:00:37.828Z",
+    "hub": "Inverness",
+    "venues": [
+      {
+        "venue": "Johnny Foxes",
+        "url": "https://foxes.johnnyfoxes.co.uk/entertainment-at-foxes/",
+        "filename": "inverness-foxes-johnnyfoxes-co-uk.json",
+        "events": 19,
+        "status": "healthy"
+      },
+      {
+        "venue": "Upstairs",
+        "url": "https://www.upstairsinverness.com/upstairs-whats-on",
+        "filename": "inverness-upstairsinverness-com.json",
+        "events": 6,
+        "status": "healthy"
+      },
+      {
+        "venue": "An Seòmar",
+        "url": "https://www.anseomar.com/what-is-on",
+        "filename": "inverness-anseomar-com.json",
+        "events": 7,
+        "status": "healthy"
+      },
+      {
+        "venue": "Sarens PSG Stadium",
+        "url": "https://ictfc.com/calendar/fixtures/",
+        "filename": "inverness-ictfc-com.json",
+        "events": 9,
+        "status": "healthy"
+      },
+      {
+        "venue": "The Malt Room",
+        "url": "https://www.themaltroom.co.uk/shop",
+        "filename": "inverness-themaltroom-co-uk.json",
+        "events": 1,
+        "status": "low"
+      },
+      {
+        "venue": "Hootananny",
+        "url": "https://hootanannyinverness.co.uk/live-music/",
+        "filename": "inverness-hootanannyinverness-co-uk.json",
+        "events": 9,
+        "status": "healthy"
+      },
+      {
+        "venue": "The Imperial",
+        "url": "https://theimperialpub.com/football-2-2",
+        "filename": "inverness-theimperialpub-com.json",
+        "events": 5,
+        "status": "healthy"
+      },
+      {
+        "venue": "MacGregor's",
+        "url": "https://www.macgregorsbars.com/live-music",
+        "filename": "inverness-macgregorsbars-com.json",
+        "events": 146,
+        "status": "healthy"
+      },
+      {
+        "venue": "Cultarlann Inbhir Nis",
+        "url": "https://cultarlann.scot/whats-on/",
+        "filename": "inverness-cultarlann-scot.json",
+        "events": 210,
+        "status": "healthy"
+      },
+      {
+        "venue": "Inverness Castle",
+        "url": "https://invernesscastle.scot/whats-on",
+        "filename": "inverness-invernesscastle-scot.json",
+        "events": 16,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 428,
+    "errors": [],
+    "duration_seconds": 34
+  },
+  {
     "timestamp": "2026-12-13T23:00:31.286Z",
     "hub": "Stirling",
     "venues": [
@@ -1062,21 +1141,5 @@
     "total_events": 255,
     "errors": [],
     "duration_seconds": 8
-  },
-  {
-    "timestamp": "2026-12-03T16:39:59.888Z",
-    "hub": "Bankside",
-    "venues": [
-      {
-        "venue": "Shakespeare's Globe",
-        "url": "https://www.shakespearesglobe.com/whats-on/",
-        "filename": "bankside-shakespeare-s-globe.json",
-        "events": 297,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 297,
-    "errors": [],
-    "duration_seconds": 17
   }
 ]
