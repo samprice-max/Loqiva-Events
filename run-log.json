@@ -1,5 +1,48 @@
 [
   {
+    "timestamp": "2026-12-13T23:00:27.556Z",
+    "hub": "Harborne",
+    "venues": [
+      {
+        "venue": "St John's Church Harborne",
+        "url": "https://stjohns.churchsuite.com/embed/calendar/json",
+        "filename": "harborne-stjohns-churchsuite-com.json",
+        "events": 147,
+        "status": "healthy"
+      },
+      {
+        "venue": "Harborne Pool & Fitness Centre",
+        "url": "https://www.placesleisure.org/centres/harborne-pool-and-fitness-centre/",
+        "filename": "harborne-placesleisure-org.json",
+        "events": 33,
+        "status": "healthy"
+      },
+      {
+        "venue": "Barefoot Yoga Harborne",
+        "url": "https://momence.com/u/barefoot-birmingham-LwZpQe",
+        "filename": "harborne-momence-com.json",
+        "events": 138,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 318,
+    "errors": [
+      {
+        "url": "http://www.whitehorseharborne.com/Live-Music.html",
+        "error": "Unexpected error occurred while trying to scrape URL. Status code: 429"
+      },
+      {
+        "url": "https://www.craftunionpubs.com/harborne-stores-birmingham/sport",
+        "error": "JSON parse failed: Unexpected token 'R', \"Redirecting...\n\" is not valid JSON"
+      },
+      {
+        "url": "https://www.harbornegolfclub.org.uk/opens",
+        "error": "Unexpected error occurred while trying to scrape URL. Status code: 429"
+      }
+    ],
+    "duration_seconds": 24
+  },
+  {
     "timestamp": "2026-12-11T17:40:41.774Z",
     "hub": "Colchester",
     "venues": [
@@ -1014,42 +1057,5 @@
     "total_events": 90,
     "errors": [],
     "duration_seconds": 6
-  },
-  {
-    "timestamp": "2026-11-29T23:20:13.514Z",
-    "hub": "Stirling",
-    "venues": [
-      {
-        "venue": "The Albert Halls",
-        "url": "https://stirlingevents.org/whats-on/venue/albert-halls/",
-        "filename": "stirling-the-albert-halls.json",
-        "events": 33,
-        "status": "healthy"
-      },
-      {
-        "venue": "Tolbooth",
-        "url": "https://stirlingevents.org/whats-on/venue/tolbooth/",
-        "filename": "stirling-tolbooth.json",
-        "events": 41,
-        "status": "healthy"
-      },
-      {
-        "venue": "Macrobert Arts Centre",
-        "url": "https://www.macrobertartscentre.org/whats-on/",
-        "filename": "stirling-macrobert-arts-centre.json",
-        "events": 56,
-        "status": "healthy"
-      },
-      {
-        "venue": "Fubar",
-        "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/",
-        "filename": "stirling-fubar.json",
-        "events": 15,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 145,
-    "errors": [],
-    "duration_seconds": 1211
   }
 ]
