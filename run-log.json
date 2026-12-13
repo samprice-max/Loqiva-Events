@@ -1,5 +1,42 @@
 [
   {
+    "timestamp": "2026-12-13T23:06:45.022Z",
+    "hub": "Colmore",
+    "venues": [
+      {
+        "venue": "Hotel du Vin Birmingham",
+        "url": "https://fp.sevenrooms.com/events/birminghamhotelduvinbistro",
+        "filename": "colmore-hotel-du-vin-birmingham.json",
+        "events": 14,
+        "status": "healthy"
+      },
+      {
+        "venue": "St Philip's Cathedral",
+        "url": "https://birminghamcathedral.com/whats-on/",
+        "filename": "colmore-st-philip-s-cathedral.json",
+        "events": 65,
+        "status": "healthy"
+      },
+      {
+        "venue": "F1 Arcade Birmingham",
+        "url": "https://birmingham.events.f1arcade.com/",
+        "filename": "colmore-f1-arcade-birmingham.json",
+        "events": 3,
+        "status": "healthy"
+      },
+      {
+        "venue": "Birmingham Town Hall",
+        "url": "https://bmusic.co.uk/whats-on",
+        "filename": "colmore-birmingham-town-hall.json",
+        "events": 97,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 179,
+    "errors": [],
+    "duration_seconds": 402
+  },
+  {
     "timestamp": "2026-12-13T23:01:37.090Z",
     "hub": "Royal Tunbridge Wells",
     "venues": [
@@ -1187,13 +1224,5 @@
     "total_events": 65,
     "errors": [],
     "duration_seconds": 10
-  },
-  {
-    "timestamp": "2026-12-04T12:09:03.685Z",
-    "hub": "Bankside",
-    "venues": [],
-    "total_events": 0,
-    "errors": [],
-    "duration_seconds": 6
   }
 ]
