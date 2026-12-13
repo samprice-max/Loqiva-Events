@@ -90,21 +90,6 @@
     "category": 12
   },
   {
-    "id": 1436422023,
-    "title": "Children’s Classic Concerts: Christmas Wishes",
-    "description": "<p>What are your Christmas Wishes? Whizzing through a winter wonderland on your sledge, building the world’s best snowman with all your friends, or warming up with a hot chocolate by a crackling fire after a frosty walk? Join us as we create a musical soundscape celebrating the wonders of the Christmas season. With music from The Nutcracker, seasonal singalongs, stories by the fire and, of course ... snowball fights, this is sure to have the whole family wrapped up in festive cheer! Featuring CCC’s Brass Ensemble along with the award-winning vocalist and violinist, Seonaid Aitken, and of course our very own Christmas percussion-playing Elf, Owen. Tickets: £12.50 adult (incl £2 bf)/ £9.50 child (incl £2 bf)</p>",
-    "address": "Tolbooth, Jail Wynd, Stirling, FK8 1DE",
-    "longitude": -3.9428,
-    "latitude": 56.1207,
-    "venue_name": "Tolbooth",
-    "image_url": "https://system.spektrix.com/tolbooth/files/4e5a337b-9a18-4db2-9853-18230c71f604.jpg",
-    "tickets_url": "https://stirlingevents.org/shows/children-s-classic-concerts-christmas-wishes/",
-    "url": "https://stirlingevents.org/shows/children-s-classic-concerts-christmas-wishes/",
-    "start_date": "2026-12-08 18:00:00",
-    "end_date": "2026-12-08 20:00:00",
-    "category": 12
-  },
-  {
     "id": 926616420,
     "title": "DF presents Scratchcard Wednesday",
     "description": "<p>Scratchcard Wednesday are a Scottish pop duo consisting of vocalist Tyrese Ojo and multi-instrumentalist Dexter Brady 14+, u18s must be accompanied by an adult Tickets £15 incl £2 bf</p>",
@@ -375,6 +360,21 @@
     "category": 3
   },
   {
+    "id": 3170016570,
+    "title": "Regular Music Presents: Constant Follower",
+    "description": "<p>Tickets: £19.50 (incl £2 bf) Over 5s only. U16s must be accompanied by an adult</p>",
+    "address": "Tolbooth, Jail Wynd, Stirling, FK8 1DE",
+    "longitude": -3.9428,
+    "latitude": 56.1207,
+    "venue_name": "Tolbooth",
+    "image_url": null,
+    "tickets_url": "https://stirlingevents.org/shows/regular-music-presents-constant-follower/",
+    "url": "https://stirlingevents.org/shows/regular-music-presents-constant-follower/",
+    "start_date": "2027-05-01 19:00:00",
+    "end_date": "2027-05-01 21:00:00",
+    "category": 25
+  },
+  {
     "id": 3249232254,
     "title": "Regular Music Presents: Hayseed Dixie",
     "description": "<p>Tickets: £27 (incl £2 bf)</p>",
@@ -448,21 +448,6 @@
     "start_date": "2027-03-20 19:30:00",
     "end_date": "2027-03-20 21:30:00",
     "category": 3
-  },
-  {
-    "id": 3527531762,
-    "title": "Sing the Greys The Album: 20th Anniversary Show",
-    "description": "<p>We are delighted to announce both our initial lineup of artists for 2026’s return of Sing the Greys, and a very special intimate second night – celebrating the 20th anniversary of Frightened Rabbit’s debut album itself. We wanted to give the iconic album that gives our night its name a proper birthday, so on Saturday 12th December, a stripped back version of our house band will be joined again by guest vocalists to perform the Sing the Greys album in its entirety, along with another set of rarities and lesser heard Frightened Rabbit songs. We are delighted to announce that some of the acts that will be joining us over the weekend will include Carla J Easton, Chris Bainbridge (Man of Moon), Gaia, Kathryn Joseph, Louis Abbott (Admiral Fallow), The Ninth Wave, Rachel Sermanni, Ross Leighton (Fatherson), Theo Bleak, Tommy Reilly and Zoe Graham – with many more to be announced too. Tickets: £27 (incl £2 bf)</p>",
-    "address": "Tolbooth, Jail Wynd, Stirling, FK8 1DE",
-    "longitude": -3.9428,
-    "latitude": 56.1207,
-    "venue_name": "Tolbooth",
-    "image_url": null,
-    "tickets_url": "https://stirlingevents.org/shows/sing-the-greys-the-album-20th-anniversary-show/",
-    "url": "https://stirlingevents.org/shows/sing-the-greys-the-album-20th-anniversary-show/",
-    "start_date": "2026-12-12 19:30:00",
-    "end_date": "2026-12-12 21:30:00",
-    "category": 12
   },
   {
     "id": 1009408108,
@@ -612,6 +597,21 @@
     "url": "https://stirlingevents.org/shows/weegie-hink-ae-adult-panto/",
     "start_date": "2026-12-18 19:30:00",
     "end_date": "2026-12-18 21:30:00",
+    "category": 3
+  },
+  {
+    "id": 2514695068,
+    "title": "Weegie Hink Ae That",
+    "description": "<p>The weegie boys are back! It’s 2027, and the boys are hitting the road again with their latest tour show. From sellout shows across the UK, the viral trio continue to go from strength to strength and return with their latest compilation of silly songs, sketches and mischief. Sprinkled with their familiar twists on Scottish life, the boys will have ye creasin from start to finish! Oh aye, and ye better be up for a singalong! <ul><li>Age 18+</li><li>Advance Ticket £24.50 (includes £2. booking fee)</li><li>On Door Ticket £26 (includes £2. booking fee)</li></ul></p>",
+    "address": "Tolbooth, Jail Wynd, Stirling, FK8 1DE",
+    "longitude": -3.9428,
+    "latitude": 56.1207,
+    "venue_name": "Tolbooth",
+    "image_url": "https://system.spektrix.com/tolbooth/files/a6a64833-eb64-421d-8fcc-1085ae4cc551.jpg",
+    "tickets_url": "https://stirlingevents.org/shows/weegie-hink-ae-that/",
+    "url": "https://stirlingevents.org/shows/weegie-hink-ae-that/",
+    "start_date": "2027-06-04 19:30:00",
+    "end_date": "2027-06-04 21:30:00",
     "category": 3
   }
 ]
