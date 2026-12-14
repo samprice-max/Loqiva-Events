@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-14T16:53:17.361Z",
+    "hub": "Colchester",
+    "venues": [
+      {
+        "venue": "Lion Walk Courtyard",
+        "url": "https://keepcolchestercool.co.uk/whats-on-colchester/?venue=lion-walk-courtyard",
+        "filename": "colchester-lion-walk-courtyard.json",
+        "events": 3,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 3,
+    "errors": [],
+    "duration_seconds": 8
+  },
+  {
     "timestamp": "2026-12-14T16:53:07.019Z",
     "hub": "Colchester",
     "venues": [
@@ -1208,21 +1224,5 @@
     "total_events": 51,
     "errors": [],
     "duration_seconds": 26
-  },
-  {
-    "timestamp": "2026-12-04T12:50:36.407Z",
-    "hub": "Bankside",
-    "venues": [
-      {
-        "venue": "The Southwark Tavern",
-        "url": "https://the-southwark-tavern-events.designmynight.com/",
-        "filename": "bankside-the-southwark-tavern.json",
-        "events": 56,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 56,
-    "errors": [],
-    "duration_seconds": 2
   }
 ]
