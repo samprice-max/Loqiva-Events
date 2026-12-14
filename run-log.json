@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-14T14:39:52.047Z",
+    "hub": "Colchester",
+    "venues": [
+      {
+        "venue": "Dragonfly Lounge",
+        "url": "https://dragonflylounge.co.uk/events",
+        "filename": "colchester-dragonfly-lounge.json",
+        "events": 10,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 10,
+    "errors": [],
+    "duration_seconds": 2
+  },
+  {
     "timestamp": "2026-12-14T14:16:12.746Z",
     "hub": "Colchester",
     "venues": [
@@ -1208,21 +1224,5 @@
     "total_events": 8,
     "errors": [],
     "duration_seconds": 6
-  },
-  {
-    "timestamp": "2026-12-04T12:27:22.331Z",
-    "hub": "Bankside",
-    "venues": [
-      {
-        "venue": "Hypha Studios Southbank",
-        "url": "https://www.tickettailor.com/all-tickets-by-date/hyphastudios/",
-        "filename": "bankside-hypha-studios-southbank.json",
-        "events": 8,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 8,
-    "errors": [],
-    "duration_seconds": 7
   }
 ]
