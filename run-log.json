@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-14T16:53:01.681Z",
+    "hub": "Colchester",
+    "venues": [
+      {
+        "venue": "Coda",
+        "url": "https://keepcolchestercool.co.uk/whats-on-colchester/?venue=coda",
+        "filename": "colchester-coda.json",
+        "events": 13,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 13,
+    "errors": [],
+    "duration_seconds": 8
+  },
+  {
     "timestamp": "2026-12-14T14:49:31.639Z",
     "hub": "Colchester",
     "venues": [
@@ -1208,21 +1224,5 @@
     "total_events": 4,
     "errors": [],
     "duration_seconds": 4
-  },
-  {
-    "timestamp": "2026-12-04T12:33:09.090Z",
-    "hub": "Bankside",
-    "venues": [
-      {
-        "venue": "Hypha Studios Southbank",
-        "url": "https://www.tickettailor.com/all-tickets-by-date/hyphastudios/",
-        "filename": "bankside-hypha-studios-southbank.json",
-        "events": 8,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 8,
-    "errors": [],
-    "duration_seconds": 6
   }
 ]
