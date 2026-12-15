@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-15T09:09:42.793Z",
+    "hub": "Colchester",
+    "venues": [
+      {
+        "venue": "Mercury Theatre",
+        "url": "https://www.mercurytheatre.co.uk/whats-on/",
+        "filename": "colchester-mercury-theatre.json",
+        "events": 330,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 330,
+    "errors": [],
+    "duration_seconds": 144
+  },
+  {
     "timestamp": "2026-12-14T17:16:17.559Z",
     "hub": "Colchester",
     "venues": [
@@ -1205,21 +1221,5 @@
     "total_events": 11,
     "errors": [],
     "duration_seconds": 10
-  },
-  {
-    "timestamp": "2026-12-04T14:13:05.065Z",
-    "hub": "Bankside",
-    "venues": [
-      {
-        "venue": "Flat Iron Square",
-        "url": "https://flatironsquare.co.uk/whatson/",
-        "filename": "bankside-flat-iron-square.json",
-        "events": 19,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 19,
-    "errors": [],
-    "duration_seconds": 2
   }
 ]
