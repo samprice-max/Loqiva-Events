@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-16T15:39:05.189Z",
+    "hub": "Dumfries",
+    "venues": [
+      {
+        "venue": "The Stove",
+        "url": "https://thestove.org/events/",
+        "filename": "dumfries-the-stove.json",
+        "events": 1,
+        "status": "low"
+      }
+    ],
+    "total_events": 1,
+    "errors": [],
+    "duration_seconds": 3
+  },
+  {
     "timestamp": "2026-12-16T15:31:11.940Z",
     "hub": "Dumfries",
     "venues": [
@@ -1205,21 +1221,5 @@
     "total_events": 0,
     "errors": [],
     "duration_seconds": 0
-  },
-  {
-    "timestamp": "2026-12-04T15:42:46.673Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "Colchester Town Hall",
-        "url": "https://colchester-events.co.uk/whats-on/?venue_filter=Town+Hall",
-        "filename": "colchester-colchester-town-hall.json",
-        "events": 18,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 18,
-    "errors": [],
-    "duration_seconds": 12
   }
 ]
