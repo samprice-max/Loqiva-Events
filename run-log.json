@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-16T16:25:39.640Z",
+    "hub": "Dumfries",
+    "venues": [
+      {
+        "venue": "The Crichton",
+        "url": "https://www.crichton.co.uk/events/whats-on/",
+        "filename": "dumfries-the-crichton.json",
+        "events": 18,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 18,
+    "errors": [],
+    "duration_seconds": 18
+  },
+  {
     "timestamp": "2026-12-16T16:23:28.076Z",
     "hub": "Dumfries",
     "venues": [
@@ -1221,13 +1237,5 @@
     "total_events": 93,
     "errors": [],
     "duration_seconds": 48
-  },
-  {
-    "timestamp": "2026-12-04T16:00:15.498Z",
-    "hub": "Colchester",
-    "venues": [],
-    "total_events": 0,
-    "errors": [],
-    "duration_seconds": 0
   }
 ]
