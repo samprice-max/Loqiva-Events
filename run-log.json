@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-16T17:00:07.806Z",
+    "hub": "Dumfries",
+    "venues": [
+      {
+        "venue": "The Regal",
+        "url": "https://www.regaldumfries.com/",
+        "filename": "dumfries-the-regal.json",
+        "events": 65,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 65,
+    "errors": [],
+    "duration_seconds": 7
+  },
+  {
     "timestamp": "2026-12-16T16:47:29.724Z",
     "hub": "Dumfries",
     "venues": [
@@ -1029,21 +1045,5 @@
     "total_events": 164,
     "errors": [],
     "duration_seconds": 4
-  },
-  {
-    "timestamp": "2026-12-09T11:03:33.907Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "Colchester Arts Centre",
-        "url": "https://colchesterartscentre.com/events/",
-        "filename": "colchester-colchester-arts-centre.json",
-        "events": 164,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 164,
-    "errors": [],
-    "duration_seconds": 3
   }
 ]
