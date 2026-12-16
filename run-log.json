@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-16T17:12:50.390Z",
+    "hub": "Dumfries",
+    "venues": [
+      {
+        "venue": "Loreburn Hall",
+        "url": "https://loreburnhall.co.uk/",
+        "filename": "dumfries-loreburn-hall.json",
+        "events": 7,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 7,
+    "errors": [],
+    "duration_seconds": 4
+  },
+  {
     "timestamp": "2026-12-16T17:04:22.451Z",
     "hub": "Dumfries",
     "venues": [
@@ -1029,21 +1045,5 @@
     "total_events": 0,
     "errors": [],
     "duration_seconds": 1
-  },
-  {
-    "timestamp": "2026-12-09T13:28:10.413Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "Colchester Castle",
-        "url": "https://colchester.cimuseums.org.uk/events/?venue=Colchester+Castle",
-        "filename": "colchester-colchester-castle.json",
-        "events": 17,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 17,
-    "errors": [],
-    "duration_seconds": 17
   }
 ]
