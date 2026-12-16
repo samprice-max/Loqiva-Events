@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-16T15:31:11.940Z",
+    "hub": "Dumfries",
+    "venues": [
+      {
+        "venue": "Theatre Royal Dumfries",
+        "url": "https://www.theatreroyaldumfries.co.uk/whats-on",
+        "filename": "dumfries-theatre-royal-dumfries.json",
+        "events": 53,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 53,
+    "errors": [],
+    "duration_seconds": 2
+  },
+  {
     "timestamp": "2026-12-16T15:25:35.155Z",
     "hub": "Dumfries",
     "venues": [
@@ -1205,21 +1221,5 @@
     "total_events": 18,
     "errors": [],
     "duration_seconds": 12
-  },
-  {
-    "timestamp": "2026-12-04T15:42:32.949Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "Castle Park",
-        "url": "https://colchester-events.co.uk/whats-on/?venue_filter=Castle+Park",
-        "filename": "colchester-castle-park.json",
-        "events": 6,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 6,
-    "errors": [],
-    "duration_seconds": 6
   }
 ]
