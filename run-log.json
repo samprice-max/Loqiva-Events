@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-16T16:47:29.724Z",
+    "hub": "Dumfries",
+    "venues": [
+      {
+        "venue": "The Cairndale Hotel",
+        "url": "https://www.cairndalehotel.co.uk/events/",
+        "filename": "dumfries-the-cairndale-hotel.json",
+        "events": 29,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 29,
+    "errors": [],
+    "duration_seconds": 2
+  },
+  {
     "timestamp": "2026-12-16T16:44:36.118Z",
     "hub": "Dumfries",
     "venues": [
@@ -1029,42 +1045,5 @@
     "total_events": 164,
     "errors": [],
     "duration_seconds": 3
-  },
-  {
-    "timestamp": "2026-12-06T23:13:58.857Z",
-    "hub": "Colmore",
-    "venues": [
-      {
-        "venue": "Hotel du Vin Birmingham",
-        "url": "https://fp.sevenrooms.com/events/birminghamhotelduvinbistro",
-        "filename": "colmore-hotel-du-vin-birmingham.json",
-        "events": 14,
-        "status": "healthy"
-      },
-      {
-        "venue": "St Philip's Cathedral",
-        "url": "https://birminghamcathedral.com/whats-on/",
-        "filename": "colmore-st-philip-s-cathedral.json",
-        "events": 73,
-        "status": "healthy"
-      },
-      {
-        "venue": "F1 Arcade Birmingham",
-        "url": "https://birmingham.events.f1arcade.com/",
-        "filename": "colmore-f1-arcade-birmingham.json",
-        "events": 3,
-        "status": "healthy"
-      },
-      {
-        "venue": "Birmingham Town Hall",
-        "url": "https://bmusic.co.uk/whats-on",
-        "filename": "colmore-birmingham-town-hall.json",
-        "events": 102,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 192,
-    "errors": [],
-    "duration_seconds": 835
   }
 ]
