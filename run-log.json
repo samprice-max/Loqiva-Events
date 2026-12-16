@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-16T15:45:14.586Z",
+    "hub": "Dumfries",
+    "venues": [
+      {
+        "venue": "The Stove",
+        "url": "https://thestove.org/events/",
+        "filename": "dumfries-the-stove.json",
+        "events": 4,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 4,
+    "errors": [],
+    "duration_seconds": 3
+  },
+  {
     "timestamp": "2026-12-16T15:39:05.189Z",
     "hub": "Dumfries",
     "venues": [
@@ -1213,13 +1229,5 @@
     "total_events": 93,
     "errors": [],
     "duration_seconds": 47
-  },
-  {
-    "timestamp": "2026-12-04T15:42:49.166Z",
-    "hub": "Colchester",
-    "venues": [],
-    "total_events": 0,
-    "errors": [],
-    "duration_seconds": 0
   }
 ]
