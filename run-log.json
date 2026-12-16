@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-16T16:44:36.118Z",
+    "hub": "Dumfries",
+    "venues": [
+      {
+        "venue": "The Cairndale Hotel",
+        "url": "https://www.cairndalehotel.co.uk/events/",
+        "filename": "dumfries-the-cairndale-hotel.json",
+        "events": 22,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 22,
+    "errors": [],
+    "duration_seconds": 3
+  },
+  {
     "timestamp": "2026-12-16T16:32:53.674Z",
     "hub": "Dumfries",
     "venues": [
@@ -1050,42 +1066,5 @@
     "total_events": 192,
     "errors": [],
     "duration_seconds": 835
-  },
-  {
-    "timestamp": "2026-12-06T23:10:19.967Z",
-    "hub": "Stirling",
-    "venues": [
-      {
-        "venue": "The Albert Halls",
-        "url": "https://stirlingevents.org/whats-on/venue/albert-halls/",
-        "filename": "stirling-the-albert-halls.json",
-        "events": 35,
-        "status": "healthy"
-      },
-      {
-        "venue": "Tolbooth",
-        "url": "https://stirlingevents.org/whats-on/venue/tolbooth/",
-        "filename": "stirling-tolbooth.json",
-        "events": 41,
-        "status": "healthy"
-      },
-      {
-        "venue": "Macrobert Arts Centre",
-        "url": "https://www.macrobertartscentre.org/whats-on/",
-        "filename": "stirling-macrobert-arts-centre.json",
-        "events": 130,
-        "status": "healthy"
-      },
-      {
-        "venue": "Fubar",
-        "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/",
-        "filename": "stirling-fubar.json",
-        "events": 16,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 222,
-    "errors": [],
-    "duration_seconds": 617
   }
 ]
