@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-16T16:09:10.859Z",
+    "hub": "Dumfries",
+    "venues": [
+      {
+        "venue": "The Venue",
+        "url": "https://www.thevenuedumfries.co.uk/events/",
+        "filename": "dumfries-the-venue.json",
+        "events": 13,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 13,
+    "errors": [],
+    "duration_seconds": 7
+  },
+  {
     "timestamp": "2026-12-16T16:01:53.414Z",
     "hub": "Dumfries",
     "venues": [
@@ -1213,21 +1229,5 @@
     "total_events": 18,
     "errors": [],
     "duration_seconds": 14
-  },
-  {
-    "timestamp": "2026-12-04T15:59:58.365Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "Castle Park",
-        "url": "https://colchester-events.co.uk/whats-on/?venue_filter=Castle+Park",
-        "filename": "colchester-castle-park.json",
-        "events": 6,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 6,
-    "errors": [],
-    "duration_seconds": 6
   }
 ]
