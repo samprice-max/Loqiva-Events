@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-16T16:26:20.164Z",
+    "hub": "Dumfries",
+    "venues": [
+      {
+        "venue": "The Crichton",
+        "url": "https://www.crichton.co.uk/events/whats-on/",
+        "filename": "dumfries-the-crichton.json",
+        "events": 18,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 18,
+    "errors": [],
+    "duration_seconds": 17
+  },
+  {
     "timestamp": "2026-12-16T16:25:39.640Z",
     "hub": "Dumfries",
     "venues": [
@@ -1221,21 +1237,5 @@
     "total_events": 460,
     "errors": [],
     "duration_seconds": 28
-  },
-  {
-    "timestamp": "2026-12-04T16:03:25.112Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "Charter Hall",
-        "url": "https://colchester-events.co.uk/whats-on/?venue_filter=Charter+Hall",
-        "filename": "colchester-charter-hall.json",
-        "events": 93,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 93,
-    "errors": [],
-    "duration_seconds": 48
   }
 ]
