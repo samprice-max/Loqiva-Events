@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-18T17:13:28.793Z",
+    "hub": "Canterbury",
+    "venues": [],
+    "total_events": 0,
+    "errors": [
+      {
+        "url": "https://www.westgatehall.org/events/",
+        "error": "Firecrawl v2 request failed with status code 402: Insufficient credits to perform this request: it can use up to 1 credits and your team has 0 left, with plan credits resetting at 2026-12-28T09:15:31.000Z. For more credits, you can upgrade your plan at https://www.firecrawl.dev/app/t/2ad57ecd-49ff-46c9-ad5e-38412384801b/settings?tab=billing or try changing the request limit to a lower value."
+      }
+    ],
+    "duration_seconds": 6
+  },
+  {
     "timestamp": "2026-12-16T17:16:38.032Z",
     "hub": "Dumfries",
     "venues": [
@@ -1035,22 +1048,6 @@
       }
     ],
     "total_events": 19,
-    "errors": [],
-    "duration_seconds": 17
-  },
-  {
-    "timestamp": "2026-12-09T13:32:41.886Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "Colchester Castle",
-        "url": "https://colchester.cimuseums.org.uk/events/?venue=Colchester+Castle",
-        "filename": "colchester-colchester-castle.json",
-        "events": 18,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 18,
     "errors": [],
     "duration_seconds": 17
   }
