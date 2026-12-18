@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-18T17:16:05.741Z",
+    "hub": "Canterbury",
+    "venues": [
+      {
+        "venue": "Westgate Hall",
+        "url": "https://www.westgatehall.org/events/",
+        "filename": "canterbury-westgatehall-org.json",
+        "events": 6,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 6,
+    "errors": [],
+    "duration_seconds": 28
+  },
+  {
     "timestamp": "2026-12-18T17:13:28.793Z",
     "hub": "Canterbury",
     "venues": [],
@@ -1034,21 +1050,5 @@
     "total_events": 11,
     "errors": [],
     "duration_seconds": 7
-  },
-  {
-    "timestamp": "2026-12-09T13:35:42.348Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "Colchester Castle",
-        "url": "https://colchester.cimuseums.org.uk/events/?venue=Colchester+Castle",
-        "filename": "colchester-colchester-castle.json",
-        "events": 19,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 19,
-    "errors": [],
-    "duration_seconds": 17
   }
 ]
