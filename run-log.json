@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-18T17:39:03.012Z",
+    "hub": "Stirling",
+    "venues": [
+      {
+        "venue": "The Albert Halls",
+        "url": "https://stirlingevents.org/whats-on/venue/albert-halls/",
+        "filename": "stirling-the-albert-halls.json",
+        "events": 29,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 29,
+    "errors": [],
+    "duration_seconds": 5
+  },
+  {
     "timestamp": "2026-12-18T17:34:17.738Z",
     "hub": "Stirling",
     "venues": [
@@ -1034,21 +1050,5 @@
     "total_events": 108,
     "errors": [],
     "duration_seconds": 12
-  },
-  {
-    "timestamp": "2026-12-09T13:46:52.541Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "Firstsite",
-        "url": "https://firstsite.uk/whats-on/",
-        "filename": "colchester-firstsite.json",
-        "events": 105,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 105,
-    "errors": [],
-    "duration_seconds": 14
   }
 ]
