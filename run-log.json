@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-18T17:45:13.452Z",
+    "hub": "Stirling",
+    "venues": [
+      {
+        "venue": "Tolbooth",
+        "url": "https://stirlingevents.org/whats-on/venue/tolbooth/",
+        "filename": "stirling-tolbooth.json",
+        "events": 44,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 44,
+    "errors": [],
+    "duration_seconds": 19
+  },
+  {
     "timestamp": "2026-12-18T17:44:36.367Z",
     "hub": "Stirling",
     "venues": [
@@ -1034,21 +1050,5 @@
     "total_events": 36,
     "errors": [],
     "duration_seconds": 3
-  },
-  {
-    "timestamp": "2026-12-09T13:52:28.925Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "Firstsite",
-        "url": "https://firstsite.uk/whats-on/",
-        "filename": "colchester-firstsite.json",
-        "events": 98,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 98,
-    "errors": [],
-    "duration_seconds": 13
   }
 ]
