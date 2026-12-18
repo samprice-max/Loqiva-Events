@@ -60,6 +60,21 @@
     "category": 25
   },
   {
+    "id": 1483356433,
+    "title": "Canterbury Academy Trust",
+    "description": "<p>The Canterbury Academy – the “school of all talents” – are at Westgate Hall, for their regular practice and rehearsal…</p>",
+    "address": "Westgate Hall, Canterbury, Kent, UK",
+    "longitude": 1.0748,
+    "latitude": 51.2798,
+    "venue_name": "Westgate Hall",
+    "image_url": "https://www.westgatehall.org/wp-content/uploads/2019/05/canterbury-wine-festival.png",
+    "tickets_url": "https://www.westgatehall.org/event/canterbury-academy-trust-3/2027-01-11/",
+    "url": "https://www.westgatehall.org/event/canterbury-academy-trust-3/2027-01-11/",
+    "start_date": "2027-01-11 12:00:00",
+    "end_date": "2027-01-11 14:00:00",
+    "category": 25
+  },
+  {
     "id": 2675836624,
     "title": "Blood Donation Sessions",
     "description": "<p>Give the gift of life… join a Blood Donation Session in 2027 at Westgate Hall. Wednesday 13th January  Wednesday 27th…</p>",
@@ -75,6 +90,21 @@
     "category": 25
   },
   {
+    "id": 754981541,
+    "title": "Canterbury Academy Trust",
+    "description": "<p>The Canterbury Academy – the “school of all talents” – are at Westgate Hall, for their regular practice and rehearsal…</p>",
+    "address": "Westgate Hall, Canterbury, Kent, UK",
+    "longitude": 1.0748,
+    "latitude": 51.2798,
+    "venue_name": "Westgate Hall",
+    "image_url": "https://www.westgatehall.org/wp-content/uploads/2019/05/canterbury-wine-festival.png",
+    "tickets_url": "https://www.westgatehall.org/event/canterbury-academy-trust-3/2027-01-18/",
+    "url": "https://www.westgatehall.org/event/canterbury-academy-trust-3/2027-01-18/",
+    "start_date": "2027-01-18 12:00:00",
+    "end_date": "2027-01-18 14:00:00",
+    "category": 25
+  },
+  {
     "id": 1689993751,
     "title": "Canterbury Card Show",
     "description": "<p>Come hang out in person at the Canterbury Card Show, the perfect spot for all card enthusiasts! Whether you’re into…</p>",
@@ -87,6 +117,36 @@
     "url": "https://www.westgatehall.org/event/canterbury-card-show-3/",
     "start_date": "2027-01-23 12:00:00",
     "end_date": "2027-01-23 14:00:00",
+    "category": 25
+  },
+  {
+    "id": 2011886896,
+    "title": "Canterbury Academy Trust",
+    "description": "<p>The Canterbury Academy – the “school of all talents” – are at Westgate Hall, for their regular practice and rehearsal…</p>",
+    "address": "Westgate Hall, Canterbury, Kent, UK",
+    "longitude": 1.0748,
+    "latitude": 51.2798,
+    "venue_name": "Westgate Hall",
+    "image_url": "https://www.westgatehall.org/wp-content/uploads/2019/05/canterbury-wine-festival.png",
+    "tickets_url": "https://www.westgatehall.org/event/canterbury-academy-trust-3/2027-01-25/",
+    "url": "https://www.westgatehall.org/event/canterbury-academy-trust-3/2027-01-25/",
+    "start_date": "2027-01-25 12:00:00",
+    "end_date": "2027-01-25 14:00:00",
+    "category": 25
+  },
+  {
+    "id": 1646385971,
+    "title": "Blood Donation Sessions",
+    "description": "<p>Give the gift of life… join a Blood Donation Session in 2027 at Westgate Hall. Wednesday 13th January  Wednesday 27th…</p>",
+    "address": "Westgate Hall, Canterbury, Kent, UK",
+    "longitude": 1.0748,
+    "latitude": 51.2798,
+    "venue_name": "Westgate Hall",
+    "image_url": "https://www.westgatehall.org/wp-content/uploads/2019/05/canterbury-wine-festival.png",
+    "tickets_url": "https://www.westgatehall.org/event/blood-donation-sessions-2027/2027-01-27/",
+    "url": "https://www.westgatehall.org/event/blood-donation-sessions-2027/2027-01-27/",
+    "start_date": "2027-01-27 12:00:00",
+    "end_date": "2027-01-27 14:00:00",
     "category": 25
   }
 ]
