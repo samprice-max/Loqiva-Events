@@ -1,5 +1,48 @@
 [
   {
+    "timestamp": "2026-12-20T23:00:24.895Z",
+    "hub": "Harborne",
+    "venues": [
+      {
+        "venue": "St John's Church Harborne",
+        "url": "https://stjohns.churchsuite.com/embed/calendar/json",
+        "filename": "harborne-stjohns-churchsuite-com.json",
+        "events": 141,
+        "status": "healthy"
+      },
+      {
+        "venue": "Harborne Pool & Fitness Centre",
+        "url": "https://www.placesleisure.org/centres/harborne-pool-and-fitness-centre/",
+        "filename": "harborne-placesleisure-org.json",
+        "events": 32,
+        "status": "healthy"
+      },
+      {
+        "venue": "Barefoot Yoga Harborne",
+        "url": "https://momence.com/u/barefoot-birmingham-LwZpQe",
+        "filename": "harborne-momence-com.json",
+        "events": 139,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 312,
+    "errors": [
+      {
+        "url": "http://www.whitehorseharborne.com/Live-Music.html",
+        "error": "Unexpected error occurred while trying to scrape URL. Status code: 429"
+      },
+      {
+        "url": "https://www.craftunionpubs.com/harborne-stores-birmingham/sport",
+        "error": "JSON parse failed: Unexpected token 'R', \"Redirecting...\n\" is not valid JSON"
+      },
+      {
+        "url": "https://www.harbornegolfclub.org.uk/opens",
+        "error": "Unexpected error occurred while trying to scrape URL. Status code: 429"
+      }
+    ],
+    "duration_seconds": 21
+  },
+  {
     "timestamp": "2026-12-18T17:45:13.452Z",
     "hub": "Stirling",
     "venues": [
@@ -1021,22 +1064,6 @@
   },
   {
     "timestamp": "2026-12-09T14:05:42.017Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "Three Wise Monkeys",
-        "url": "https://threewisemonkeyscolchester.com/events.ics?scope=future",
-        "filename": "colchester-three-wise-monkeys.json",
-        "events": 36,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 36,
-    "errors": [],
-    "duration_seconds": 3
-  },
-  {
-    "timestamp": "2026-12-09T14:02:16.551Z",
     "hub": "Colchester",
     "venues": [
       {
