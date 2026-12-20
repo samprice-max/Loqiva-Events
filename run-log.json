@@ -1,5 +1,42 @@
 [
   {
+    "timestamp": "2026-12-20T23:05:00.487Z",
+    "hub": "Colmore",
+    "venues": [
+      {
+        "venue": "Hotel du Vin Birmingham",
+        "url": "https://fp.sevenrooms.com/events/birminghamhotelduvinbistro",
+        "filename": "colmore-hotel-du-vin-birmingham.json",
+        "events": 18,
+        "status": "healthy"
+      },
+      {
+        "venue": "St Philip's Cathedral",
+        "url": "https://birminghamcathedral.com/whats-on/",
+        "filename": "colmore-st-philip-s-cathedral.json",
+        "events": 67,
+        "status": "healthy"
+      },
+      {
+        "venue": "F1 Arcade Birmingham",
+        "url": "https://birmingham.events.f1arcade.com/",
+        "filename": "colmore-f1-arcade-birmingham.json",
+        "events": 1,
+        "status": "low"
+      },
+      {
+        "venue": "Birmingham Town Hall",
+        "url": "https://bmusic.co.uk/whats-on",
+        "filename": "colmore-birmingham-town-hall.json",
+        "events": 91,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 177,
+    "errors": [],
+    "duration_seconds": 297
+  },
+  {
     "timestamp": "2026-12-20T23:01:32.829Z",
     "hub": "Royal Tunbridge Wells",
     "venues": [
@@ -1136,21 +1173,5 @@
       }
     ],
     "duration_seconds": 131
-  },
-  {
-    "timestamp": "2026-12-11T17:07:17.272Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "The Minories",
-        "url": "https://www.theminories.org/whats-on",
-        "filename": "colchester-the-minories.json",
-        "events": 2,
-        "status": "low"
-      }
-    ],
-    "total_events": 2,
-    "errors": [],
-    "duration_seconds": 2
   }
 ]
