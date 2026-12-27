@@ -150,36 +150,6 @@
     "category": 12
   },
   {
-    "id": 1847386777,
-    "title": "It's A Wonderful Life (U) (film screening) -  evening ",
-    "description": "<p>Tickets: £6 (incl £2 bf) £10 (incl £2 bf) - with mulled wine and mince pie (non-alcoholic alternative available)</p>",
-    "address": "Tolbooth, Jail Wynd, Stirling, FK8 1DE",
-    "longitude": -3.9428,
-    "latitude": 56.1207,
-    "venue_name": "Tolbooth",
-    "image_url": null,
-    "tickets_url": "https://stirlingevents.org/shows/its-a-wonderful-life-u-film-screening-evening/",
-    "url": "https://stirlingevents.org/shows/its-a-wonderful-life-u-film-screening-evening/",
-    "start_date": "2026-12-23 19:00:00",
-    "end_date": "2026-12-23 21:00:00",
-    "category": 7
-  },
-  {
-    "id": 710485550,
-    "title": "It's A Wonderful Life (U) (film screening) - matinee showing",
-    "description": "<p>Tickets: £6 (incl £2 bf) £10 - with a hot drink (tea, coffee or hot chocolate) and mince pie (incl £2 bf)</p>",
-    "address": "Tolbooth, Jail Wynd, Stirling, FK8 1DE",
-    "longitude": -3.9428,
-    "latitude": 56.1207,
-    "venue_name": "Tolbooth",
-    "image_url": null,
-    "tickets_url": "https://stirlingevents.org/shows/its-a-wonderful-life-u-film-screening-matinee-showing/",
-    "url": "https://stirlingevents.org/shows/its-a-wonderful-life-u-film-screening-matinee-showing/",
-    "start_date": "2026-12-23 14:30:00",
-    "end_date": "2026-12-23 16:30:00",
-    "category": 7
-  },
-  {
     "id": 1976890850,
     "title": "IVW: Rachel Sermanni",
     "description": "<p>Rachel Sermanni is a Scottish based singer/songwriter that makes the mundane moments mystical: shock-positive pregnancy tests in train-station toilets, coffee machine breakages, cold river swims, the regret of not saying ‘I love You', the moon & how it pulls, bare feet on wood floors, the soft glow of a house plant, ‘what even is consciousness?’, strange dreams lingering in quiet mornings… Sometimes, her songs speak of the rare moments of quiet-still, found in the midst of this struggle & desire. Rachel’s most recent offering is her 4th studio album : Dreamer Awake. An in depth assortment of playful and candid vignettes, peeping into life: after birth, after separation and in the wake of recognising the internalised conditionings of patriarchy. She seeks to be honest with herself and her environment. She seeks to express from this raw place. She seeks to speak from the descent, the plateaus, the dream-catchings and contemplations of womanhood. There are no conclusions to be drawn. It is a call to arms, of sorts, to wake up and dream the future, to dismiss the external for a minute and tend to the inner landscape of heart and mind. To not be distracted. To focus on the light and the shadow in equal measure. Since the release of Dreamer Awake, Rachel has become a mother for the second time and continues to explore this experience while offering her songs and also her insights into creativity. Tickets: Advance: £19.50 (incl £2 bf) On the door £21 (incl £2 bf)</p>",
@@ -312,6 +282,21 @@
     "url": "https://stirlingevents.org/shows/lizabett-russo/",
     "start_date": "2027-02-19 19:30:00",
     "end_date": "2027-02-19 21:30:00",
+    "category": 12
+  },
+  {
+    "id": 1933978803,
+    "title": "Louis Abbott + Mietta",
+    "description": "<p>Tickets: £16 Advance (incl £2 bf) £17 On the door (incl £2 bf)</p>",
+    "address": "Tolbooth, Jail Wynd, Stirling, FK8 1DE",
+    "longitude": -3.9428,
+    "latitude": 56.1207,
+    "venue_name": "Tolbooth",
+    "image_url": null,
+    "tickets_url": "https://stirlingevents.org/shows/louis-abbott-mietta/",
+    "url": "https://stirlingevents.org/shows/louis-abbott-mietta/",
+    "start_date": "2027-03-26 19:30:00",
+    "end_date": "2027-03-26 21:30:00",
     "category": 12
   },
   {
