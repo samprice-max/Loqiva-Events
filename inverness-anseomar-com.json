@@ -1,20 +1,5 @@
 [
   {
-    "id": 1588821213,
-    "title": "OASNESS",
-    "description": "<p>OASNESS bring the sound and anthems of Oasis to life with a high-energy tribute to one of Britain's biggest bands.</p>",
-    "address": "An Seòmar, 11-19 Church St, Inverness, IV1 1DZ",
-    "longitude": -4.225917,
-    "latitude": 57.4777388,
-    "venue_name": "An Seòmar",
-    "image_url": "https://static.wixstatic.com/media/9c3627_2de9690784374ab8a6a872a7be0e95f9~mv2.png",
-    "tickets_url": "https://www.universe.com/events/oasness-tickets-T2BKFL",
-    "url": "https://www.universe.com/events/oasness-tickets-T2BKFL",
-    "start_date": "2026-12-27 19:00:00",
-    "end_date": "2026-12-27 22:00:00",
-    "category": 12
-  },
-  {
     "id": 3710627257,
     "title": "FOLK'D UP",
     "description": "<p>Folk’d Up are a folk/indie band based in the Highlands of Scotland, with all songs written by band members Wharton &amp; Bain</p>",
@@ -87,6 +72,36 @@
     "url": "https://www.universe.com/events/the-phonics-word-gets-around-30th-anniversary-tour-tickets-WF2BXL",
     "start_date": "2027-02-27 19:00:00",
     "end_date": "2027-02-27 23:00:00",
+    "category": 12
+  },
+  {
+    "id": 290833330,
+    "title": "Seann Walsh: This is Tourture",
+    "description": "<p>After his sell-out 2023 tour, the UK’s dishevelled king of stand-up, award-winning Seann Walsh, returns with a brand-new hour of side-splitting comedy.</p>",
+    "address": "An Seòmar, 11-19 Church St, Inverness, IV1 1DZ",
+    "longitude": -4.225917,
+    "latitude": 57.4777388,
+    "venue_name": "An Seòmar",
+    "image_url": "https://static.wixstatic.com/media/9c3627_5f6c87533c124de68f945d94f066efbd~mv2.jpg",
+    "tickets_url": "https://www.universe.com/seannwalshinverness",
+    "url": "https://www.universe.com/seannwalshinverness",
+    "start_date": "2027-03-17 19:00:00",
+    "end_date": "2027-03-17 22:00:00",
+    "category": 3
+  },
+  {
+    "id": 2642294550,
+    "title": "An Seòmar Presents Rock of the Ages",
+    "description": "<p>The Rock of Ages Experience is the UK’s ultimate celebration of 80s rock, the ultimate tribute to the rock of ages musical and film! A full-throttle tribute that explodes with energy, passion, and pure nostalgia.</p>",
+    "address": "An Seòmar, 11-19 Church St, Inverness, IV1 1DZ",
+    "longitude": -4.225917,
+    "latitude": 57.4777388,
+    "venue_name": "An Seòmar",
+    "image_url": "https://static.wixstatic.com/media/0c6865_dc87c673734c41bbb45aedafc3c1eced~mv2.jpg",
+    "tickets_url": "https://www.universe.com/events/an-seomar-presents-the-rock-of-ages-experience-tickets-BL9R08",
+    "url": "https://www.universe.com/events/an-seomar-presents-the-rock-of-ages-experience-tickets-BL9R08",
+    "start_date": "2027-03-27 19:00:00",
+    "end_date": "2027-03-27 22:00:00",
     "category": 12
   }
 ]
