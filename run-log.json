@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-30T13:25:04.086Z",
+    "hub": "Jewellery Quarter",
+    "venues": [
+      {
+        "venue": "1000 Trades",
+        "url": "https://1000trades.org.uk/whats-on-news-events/",
+        "filename": "jewellery-quarter-1000-trades.json",
+        "events": 61,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 61,
+    "errors": [],
+    "duration_seconds": 2
+  },
+  {
     "timestamp": "2026-12-30T11:17:57.059Z",
     "hub": "Jewellery Quarter",
     "venues": [
@@ -991,21 +1007,5 @@
     "total_events": 330,
     "errors": [],
     "duration_seconds": 144
-  },
-  {
-    "timestamp": "2026-12-14T17:16:17.559Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "Mercury Theatre",
-        "url": "https://www.mercurytheatre.co.uk/whats-on/",
-        "filename": "colchester-mercury-theatre.json",
-        "events": 925,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 925,
-    "errors": [],
-    "duration_seconds": 171
   }
 ]
