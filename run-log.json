@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-30T10:41:35.663Z",
+    "hub": "Jewellery Quarter",
+    "venues": [
+      {
+        "venue": "The Actress and Bishop",
+        "url": "https://theactressandbishop.co.uk/events/",
+        "filename": "jewellery-quarter-the-actress-and-bishop.json",
+        "events": 47,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 47,
+    "errors": [],
+    "duration_seconds": 4
+  },
+  {
     "timestamp": "2026-12-30T10:35:56.127Z",
     "hub": "Jewellery Quarter",
     "venues": [
@@ -988,42 +1004,5 @@
     "total_events": 5,
     "errors": [],
     "duration_seconds": 3
-  },
-  {
-    "timestamp": "2026-12-13T23:06:45.022Z",
-    "hub": "Colmore",
-    "venues": [
-      {
-        "venue": "Hotel du Vin Birmingham",
-        "url": "https://fp.sevenrooms.com/events/birminghamhotelduvinbistro",
-        "filename": "colmore-hotel-du-vin-birmingham.json",
-        "events": 14,
-        "status": "healthy"
-      },
-      {
-        "venue": "St Philip's Cathedral",
-        "url": "https://birminghamcathedral.com/whats-on/",
-        "filename": "colmore-st-philip-s-cathedral.json",
-        "events": 65,
-        "status": "healthy"
-      },
-      {
-        "venue": "F1 Arcade Birmingham",
-        "url": "https://birmingham.events.f1arcade.com/",
-        "filename": "colmore-f1-arcade-birmingham.json",
-        "events": 3,
-        "status": "healthy"
-      },
-      {
-        "venue": "Birmingham Town Hall",
-        "url": "https://bmusic.co.uk/whats-on",
-        "filename": "colmore-birmingham-town-hall.json",
-        "events": 97,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 179,
-    "errors": [],
-    "duration_seconds": 402
   }
 ]
