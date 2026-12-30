@@ -1,0 +1,62 @@
+[
+  {
+    "id": 2550588240,
+    "title": "Quiz Wednesdays",
+    "description": "<p>Bring a team of up to seven for the weekly pub quiz.</p><p><strong>Time:</strong> 7–9.30pm</p>",
+    "address": "Temper & Brown, 12-13 Albion St, Birmingham B1 3ED",
+    "longitude": -1.9142671019984114,
+    "latitude": 52.48478631203296,
+    "venue_name": "Temper & Brown",
+    "image_url": "https://temperandbrown.com/wp-content/uploads/2025/05/8-1024x576.jpg",
+    "tickets_url": "https://www.eventbrite.ca/e/temper-brown-quiz-wednesdays-tickets-1796912115509?aff=oddtdtcreator",
+    "url": "https://temperandbrown.com/whats-on/",
+    "start_date": "2026-12-30 19:00:00",
+    "end_date": "2026-12-30 21:30:00",
+    "category": 16
+  },
+  {
+    "id": 1063581559,
+    "title": "Buffet Thursdays",
+    "description": "<p>Jerk chicken, curry mutton, rice and peas, plus vegan dishes.</p><p><strong>Time:</strong> 6–9pm · £12.50 per person from 10 December</p>",
+    "address": "Temper & Brown, 12-13 Albion St, Birmingham B1 3ED",
+    "longitude": -1.9142671019984114,
+    "latitude": 52.48478631203296,
+    "venue_name": "Temper & Brown",
+    "image_url": "https://temperandbrown.com/wp-content/plugins/tb-event-programme/assets/buffet.webp",
+    "tickets_url": "https://temperandbrown.com/whats-on/",
+    "url": "https://temperandbrown.com/whats-on/",
+    "start_date": "2026-12-31 18:00:00",
+    "end_date": "2026-12-31 21:00:00",
+    "category": 8
+  },
+  {
+    "id": 2657497759,
+    "title": "New Year’s Eve at Temper & Brown",
+    "description": "<p>See out 2026 with good music, great cocktails and a midnight toast. Get your friends together, head down to Albion Street in the Jewellery Quarter, and dance your way into 2027 with us.</p><p><strong>Time:</strong> 6pm–1am</p>",
+    "address": "Temper & Brown, 12-13 Albion St, Birmingham B1 3ED",
+    "longitude": -1.9142671019984114,
+    "latitude": 52.48478631203296,
+    "venue_name": "Temper & Brown",
+    "image_url": "https://temperandbrown.com/wp-content/uploads/2026/12/Snowy-Temper-Brown-storefront.png",
+    "tickets_url": "https://www.eventbrite.ca/e/new-years-eve-at-temper-brown-tickets-2005707164120",
+    "url": "https://temperandbrown.com/whats-on/",
+    "start_date": "2026-12-31 18:00:00",
+    "end_date": "2027-01-01 01:00:00",
+    "category": 16
+  },
+  {
+    "id": 2553979550,
+    "title": "An Evening with Noel Blake",
+    "description": "<p>Noel Blake opened the scoring when Blues beat Aston Villa 3–0 at St Andrew’s in December 1982. Join the former Birmingham City defender at the pub for his memories of playing in royal blue. Bring a story from the terraces, or pull up a chair and hear one for the first time. Entry is free.</p><p><strong>Time:</strong> 7–9.30pm</p>",
+    "address": "Temper & Brown, 12-13 Albion St, Birmingham B1 3ED",
+    "longitude": -1.9142671019984114,
+    "latitude": 52.48478631203296,
+    "venue_name": "Temper & Brown",
+    "image_url": "https://temperandbrown.com/wp-content/plugins/tb-event-programme/assets/noel.webp",
+    "tickets_url": "https://www.eventbrite.com/e/an-evening-with-noel-blake-birmingham-citys-cult-hero-tickets-2005090826638?aff=oddtdtcreator&keep_tld=true",
+    "url": "https://temperandbrown.com/whats-on/",
+    "start_date": "2027-01-14 19:00:00",
+    "end_date": "2027-01-14 21:30:00",
+    "category": 17
+  }
+]
