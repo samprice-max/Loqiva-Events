@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-30T10:51:15.925Z",
+    "hub": "Jewellery Quarter",
+    "venues": [
+      {
+        "venue": "Temper & Brown",
+        "url": "https://temperandbrown.com/whats-on/",
+        "filename": "jewellery-quarter-temper-brown.json",
+        "events": 4,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 4,
+    "errors": [],
+    "duration_seconds": 3
+  },
+  {
     "timestamp": "2026-12-30T10:45:57.280Z",
     "hub": "Jewellery Quarter",
     "venues": [
@@ -986,22 +1002,6 @@
       }
     ],
     "total_events": 1,
-    "errors": [],
-    "duration_seconds": 2
-  },
-  {
-    "timestamp": "2026-12-14T14:39:52.047Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "Dragonfly Lounge",
-        "url": "https://dragonflylounge.co.uk/events",
-        "filename": "colchester-dragonfly-lounge.json",
-        "events": 10,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 10,
     "errors": [],
     "duration_seconds": 2
   }
