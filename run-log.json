@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-30T11:12:37.716Z",
+    "hub": "Jewellery Quarter",
+    "venues": [
+      {
+        "venue": "St Paul's Church",
+        "url": "https://stpaulsjq.church/whats-on",
+        "filename": "jewellery-quarter-st-paul-s-church.json",
+        "events": 63,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 63,
+    "errors": [],
+    "duration_seconds": 2
+  },
+  {
     "timestamp": "2026-12-30T10:51:15.925Z",
     "hub": "Jewellery Quarter",
     "venues": [
@@ -988,21 +1004,5 @@
     "total_events": 13,
     "errors": [],
     "duration_seconds": 8
-  },
-  {
-    "timestamp": "2026-12-14T14:49:31.639Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "Essex Sport Arena",
-        "url": "https://www.essexrebels.co.uk/basketball/fixtures/",
-        "filename": "colchester-essex-sport-arena.json",
-        "events": 1,
-        "status": "low"
-      }
-    ],
-    "total_events": 1,
-    "errors": [],
-    "duration_seconds": 2
   }
 ]
