@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-30T13:33:40.040Z",
+    "hub": "Jewellery Quarter",
+    "venues": [
+      {
+        "venue": "Pen Museum",
+        "url": "https://penmuseum.org.uk/events/",
+        "filename": "jewellery-quarter-pen-museum.json",
+        "events": 5,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 5,
+    "errors": [],
+    "duration_seconds": 3
+  },
+  {
     "timestamp": "2026-12-30T13:28:17.905Z",
     "hub": "Jewellery Quarter",
     "venues": [
@@ -991,21 +1007,5 @@
     "total_events": 53,
     "errors": [],
     "duration_seconds": 2
-  },
-  {
-    "timestamp": "2026-12-15T09:16:22.732Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "Mercury Theatre",
-        "url": "https://www.mercurytheatre.co.uk/whats-on/",
-        "filename": "colchester-mercury-theatre.json",
-        "events": 330,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 330,
-    "errors": [],
-    "duration_seconds": 140
   }
 ]
