@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-30T10:30:30.024Z",
+    "hub": "Jewellery Quarter",
+    "venues": [],
+    "total_events": 0,
+    "errors": [
+      {
+        "url": "https://rbsa.org.uk/whats-on/",
+        "error": "fetch failed"
+      }
+    ],
+    "duration_seconds": 11
+  },
+  {
     "timestamp": "2026-12-27T23:04:25.503Z",
     "hub": "Colmore",
     "venues": [
@@ -1153,48 +1166,5 @@
     "total_events": 204,
     "errors": [],
     "duration_seconds": 28
-  },
-  {
-    "timestamp": "2026-12-13T23:00:27.556Z",
-    "hub": "Harborne",
-    "venues": [
-      {
-        "venue": "St John's Church Harborne",
-        "url": "https://stjohns.churchsuite.com/embed/calendar/json",
-        "filename": "harborne-stjohns-churchsuite-com.json",
-        "events": 147,
-        "status": "healthy"
-      },
-      {
-        "venue": "Harborne Pool & Fitness Centre",
-        "url": "https://www.placesleisure.org/centres/harborne-pool-and-fitness-centre/",
-        "filename": "harborne-placesleisure-org.json",
-        "events": 33,
-        "status": "healthy"
-      },
-      {
-        "venue": "Barefoot Yoga Harborne",
-        "url": "https://momence.com/u/barefoot-birmingham-LwZpQe",
-        "filename": "harborne-momence-com.json",
-        "events": 138,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 318,
-    "errors": [
-      {
-        "url": "http://www.whitehorseharborne.com/Live-Music.html",
-        "error": "Unexpected error occurred while trying to scrape URL. Status code: 429"
-      },
-      {
-        "url": "https://www.craftunionpubs.com/harborne-stores-birmingham/sport",
-        "error": "JSON parse failed: Unexpected token 'R', \"Redirecting...\n\" is not valid JSON"
-      },
-      {
-        "url": "https://www.harbornegolfclub.org.uk/opens",
-        "error": "Unexpected error occurred while trying to scrape URL. Status code: 429"
-      }
-    ],
-    "duration_seconds": 24
   }
 ]
