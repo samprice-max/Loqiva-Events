@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-30T11:13:50.931Z",
+    "hub": "Jewellery Quarter",
+    "venues": [
+      {
+        "venue": "St Paul's Church",
+        "url": "https://stpaulsjq.church/whats-on",
+        "filename": "jewellery-quarter-st-paul-s-church.json",
+        "events": 63,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 63,
+    "errors": [],
+    "duration_seconds": 3
+  },
+  {
     "timestamp": "2026-12-30T11:12:37.716Z",
     "hub": "Jewellery Quarter",
     "venues": [
@@ -988,21 +1004,5 @@
     "total_events": 4,
     "errors": [],
     "duration_seconds": 3
-  },
-  {
-    "timestamp": "2026-12-14T16:53:01.681Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "Coda",
-        "url": "https://keepcolchestercool.co.uk/whats-on-colchester/?venue=coda",
-        "filename": "colchester-coda.json",
-        "events": 13,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 13,
-    "errors": [],
-    "duration_seconds": 8
   }
 ]
