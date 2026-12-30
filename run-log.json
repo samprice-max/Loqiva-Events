@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-30T11:16:31.869Z",
+    "hub": "Jewellery Quarter",
+    "venues": [
+      {
+        "venue": "St Paul's Church",
+        "url": "https://stpaulsjq.church/whats-on",
+        "filename": "jewellery-quarter-st-paul-s-church.json",
+        "events": 63,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 63,
+    "errors": [],
+    "duration_seconds": 2
+  },
+  {
     "timestamp": "2026-12-30T11:15:13.534Z",
     "hub": "Jewellery Quarter",
     "venues": [
@@ -988,21 +1004,5 @@
       }
     ],
     "duration_seconds": 6
-  },
-  {
-    "timestamp": "2026-12-14T16:53:17.361Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "Lion Walk Courtyard",
-        "url": "https://keepcolchestercool.co.uk/whats-on-colchester/?venue=lion-walk-courtyard",
-        "filename": "colchester-lion-walk-courtyard.json",
-        "events": 3,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 3,
-    "errors": [],
-    "duration_seconds": 8
   }
 ]
