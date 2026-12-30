@@ -898,20 +898,5 @@
     "start_date": "2027-12-18 21:00:00",
     "end_date": "2027-12-19 01:00:00",
     "category": 16
-  },
-  {
-    "id": 2378780309,
-    "title": "NowHam+ : A Night of Credible 80s",
-    "description": "<p>The flashing neon of the years 1980-89 still appears brightly in the rear view mirror of our rusting Austin Metro 35 years later, the 80s having proven to be one of the longest decades in history, with a deep influence over swathes of our contemporary culture. Likewise, NowHam’s selection of Credible 80s is a long-standing feature at 1000 Trades, having been a monthly feature since the very beginning.</p>",
-    "address": "1000 Trades, 16 Frederick St, Birmingham B1 3HE",
-    "longitude": -1.9115848445226804,
-    "latitude": 52.485292508350454,
-    "venue_name": "1000 Trades",
-    "image_url": "https://1000trades.org.uk/static/7eeb49edad76d4d830d1930996c4fc34/09f10/nowham-plus-insta.jpg",
-    "tickets_url": "https://1000trades.org.uk/events/1000-trades-presents-nowham-a-night-of-credible-80s-2026-07-25-2026-08-29-2026-09-26-2026-10-31-2026-11-28-2026-12-26-2027-01-30-2027-02-27-2027-03-27-2027-04-24-2027-05-29-2027-06-26-20-27-2027-12-25/",
-    "url": "https://1000trades.org.uk/events/1000-trades-presents-nowham-a-night-of-credible-80s-2026-07-25-2026-08-29-2026-09-26-2026-10-31-2026-11-28-2026-12-26-2027-01-30-2027-02-27-2027-03-27-2027-04-24-2027-05-29-2027-06-26-20-27-2027-12-25/",
-    "start_date": "2027-12-25 21:00:00",
-    "end_date": "2027-12-26 01:00:00",
-    "category": 16
   }
 ]
