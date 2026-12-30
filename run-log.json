@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-30T10:31:08.831Z",
+    "hub": "Jewellery Quarter",
+    "venues": [],
+    "total_events": 0,
+    "errors": [
+      {
+        "url": "https://rbsa.org.uk/whats-on/",
+        "error": "fetch failed"
+      }
+    ],
+    "duration_seconds": 11
+  },
+  {
     "timestamp": "2026-12-30T10:30:30.024Z",
     "hub": "Jewellery Quarter",
     "venues": [],
@@ -1129,42 +1142,5 @@
     "total_events": 428,
     "errors": [],
     "duration_seconds": 34
-  },
-  {
-    "timestamp": "2026-12-13T23:00:31.286Z",
-    "hub": "Stirling",
-    "venues": [
-      {
-        "venue": "The Albert Halls",
-        "url": "https://stirlingevents.org/whats-on/venue/albert-halls/",
-        "filename": "stirling-the-albert-halls.json",
-        "events": 32,
-        "status": "healthy"
-      },
-      {
-        "venue": "Tolbooth",
-        "url": "https://stirlingevents.org/whats-on/venue/tolbooth/",
-        "filename": "stirling-tolbooth.json",
-        "events": 41,
-        "status": "healthy"
-      },
-      {
-        "venue": "Macrobert Arts Centre",
-        "url": "https://www.macrobertartscentre.org/whats-on/",
-        "filename": "stirling-macrobert-arts-centre.json",
-        "events": 117,
-        "status": "healthy"
-      },
-      {
-        "venue": "Fubar",
-        "url": "https://www.skiddle.com/whats-on/Stirling/Fubar/",
-        "filename": "stirling-fubar.json",
-        "events": 14,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 204,
-    "errors": [],
-    "duration_seconds": 28
   }
 ]
