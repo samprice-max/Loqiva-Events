@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-30T10:45:57.280Z",
+    "hub": "Jewellery Quarter",
+    "venues": [
+      {
+        "venue": "The Actress and Bishop",
+        "url": "https://theactressandbishop.co.uk/events/",
+        "filename": "jewellery-quarter-the-actress-and-bishop.json",
+        "events": 47,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 47,
+    "errors": [],
+    "duration_seconds": 4
+  },
+  {
     "timestamp": "2026-12-30T10:41:35.663Z",
     "hub": "Jewellery Quarter",
     "venues": [
@@ -988,21 +1004,5 @@
     "total_events": 10,
     "errors": [],
     "duration_seconds": 2
-  },
-  {
-    "timestamp": "2026-12-14T14:16:12.746Z",
-    "hub": "Colchester",
-    "venues": [
-      {
-        "venue": "St Botolph's Church",
-        "url": "https://stbotolphs.org/concerts/",
-        "filename": "colchester-st-botolph-s-church.json",
-        "events": 5,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 5,
-    "errors": [],
-    "duration_seconds": 3
   }
 ]
