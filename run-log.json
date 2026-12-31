@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-31T11:39:28.911Z",
+    "hub": "Bay Ridge",
+    "venues": [
+      {
+        "venue": "Alpine Cinemas",
+        "url": "https://www.alpinecinemas.com/",
+        "filename": "bay-ridge-alpine-cinemas.json",
+        "events": 83,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 83,
+    "errors": [],
+    "duration_seconds": 6
+  },
+  {
     "timestamp": "2026-12-31T10:48:09.655Z",
     "hub": "Thornton Heath",
     "venues": [
@@ -991,21 +1007,5 @@
     "total_events": 60,
     "errors": [],
     "duration_seconds": 35
-  },
-  {
-    "timestamp": "2026-12-16T15:45:14.586Z",
-    "hub": "Dumfries",
-    "venues": [
-      {
-        "venue": "The Stove",
-        "url": "https://thestove.org/events/",
-        "filename": "dumfries-the-stove.json",
-        "events": 4,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 4,
-    "errors": [],
-    "duration_seconds": 3
   }
 ]
