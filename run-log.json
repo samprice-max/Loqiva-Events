@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-31T11:43:38.367Z",
+    "hub": "Bay Ridge",
+    "venues": [
+      {
+        "venue": "Alpine Cinemas",
+        "url": "https://www.alpinecinemas.com/",
+        "filename": "bay-ridge-alpine-cinemas.json",
+        "events": 54,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 54,
+    "errors": [],
+    "duration_seconds": 6
+  },
+  {
     "timestamp": "2026-12-31T11:39:28.911Z",
     "hub": "Bay Ridge",
     "venues": [
@@ -991,21 +1007,5 @@
     "total_events": 60,
     "errors": [],
     "duration_seconds": 10
-  },
-  {
-    "timestamp": "2026-12-16T15:58:44.491Z",
-    "hub": "Dumfries",
-    "venues": [
-      {
-        "venue": "RBC Film Theatre",
-        "url": "https://rbcfilmtheatre.co.uk/all-listings",
-        "filename": "dumfries-rbc-film-theatre.json",
-        "events": 60,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 60,
-    "errors": [],
-    "duration_seconds": 35
   }
 ]
