@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-31T10:41:55.040Z",
+    "hub": "Thornton Heath",
+    "venues": [
+      {
+        "venue": "Thornton Heath Leisure Centre",
+        "url": "https://www.better.org.uk/leisure-centre/london/croydon/thornton-heath-leisure-centre/timetable",
+        "filename": "thornton-heath-thornton-heath-leisure-centre.json",
+        "events": 7,
+        "status": "healthy"
+      }
+    ],
+    "total_events": 7,
+    "errors": [],
+    "duration_seconds": 7
+  },
+  {
     "timestamp": "2026-12-30T13:33:40.040Z",
     "hub": "Jewellery Quarter",
     "venues": [
@@ -978,22 +994,6 @@
   },
   {
     "timestamp": "2026-12-16T15:31:11.940Z",
-    "hub": "Dumfries",
-    "venues": [
-      {
-        "venue": "Theatre Royal Dumfries",
-        "url": "https://www.theatreroyaldumfries.co.uk/whats-on",
-        "filename": "dumfries-theatre-royal-dumfries.json",
-        "events": 53,
-        "status": "healthy"
-      }
-    ],
-    "total_events": 53,
-    "errors": [],
-    "duration_seconds": 2
-  },
-  {
-    "timestamp": "2026-12-16T15:25:35.155Z",
     "hub": "Dumfries",
     "venues": [
       {
